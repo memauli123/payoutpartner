@@ -1,0 +1,1001 @@
+invoice_id,freelancer_id,freelancer_name,trade,company_name,project_id,project_name,invoice_date,hours_worked,hourly_rate,subtotal,gst_rate,gst_amount,total_amount,payment_status
+INV0001,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ058,Office Park Fitout 58,2021-01-02,31.0,791,24521.0,0.18,4413.78,28934.78,Paid
+INV0002,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ058,Office Park Fitout 58,2021-01-16,28.8,732,21081.6,0.18,3794.69,24876.29,Paid
+INV0003,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ058,Office Park Fitout 58,2021-01-23,20.3,755,15326.5,0.18,2758.77,18085.27,Paid
+INV0004,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ048,Hospital Wing Extension 48,2021-01-31,26.8,740,19832.0,0.18,3569.76,23401.76,Paid
+INV0005,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ048,Hospital Wing Extension 48,2021-02-07,39.3,769,30221.7,0.18,5439.91,35661.61,Paid
+INV0006,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ058,Office Park Fitout 58,2021-02-20,39.8,760,30248.0,0.18,5444.64,35692.64,Paid
+INV0007,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ007,Commercial Tower Block 7,2021-02-24,20.6,839,17283.4,0.18,3111.01,20394.41,Paid
+INV0008,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ058,Office Park Fitout 58,2021-02-27,30.5,874,26657.0,0.18,4798.26,31455.26,Pending
+INV0009,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ048,Hospital Wing Extension 48,2021-02-28,37.5,745,27937.5,0.18,5028.75,32966.25,Paid
+INV0010,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ058,Office Park Fitout 58,2021-03-13,46.2,846,39085.2,0.18,7035.34,46120.54,Pending
+INV0011,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ048,Hospital Wing Extension 48,2021-03-14,47.5,818,38855.0,0.18,6993.9,45848.9,Pending
+INV0012,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ007,Commercial Tower Block 7,2021-03-17,28.7,948,27207.6,0.18,4897.37,32104.97,Paid
+INV0013,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ058,Office Park Fitout 58,2021-03-20,32.0,812,25984.0,0.18,4677.12,30661.12,Paid
+INV0014,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ048,Hospital Wing Extension 48,2021-03-21,25.4,826,20980.4,0.18,3776.47,24756.87,Paid
+INV0015,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ007,Commercial Tower Block 7,2021-03-31,22.1,862,19050.2,0.18,3429.04,22479.24,Paid
+INV0016,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ058,Office Park Fitout 58,2021-04-03,21.7,797,17294.9,0.18,3113.08,20407.98,Paid
+INV0017,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ007,Commercial Tower Block 7,2021-04-07,43.8,830,36354.0,0.18,6543.72,42897.72,Paid
+INV0018,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ048,Hospital Wing Extension 48,2021-04-11,29.7,849,25215.3,0.18,4538.75,29754.05,Paid
+INV0019,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ007,Commercial Tower Block 7,2021-04-14,21.1,936,19749.6,0.18,3554.93,23304.53,Paid
+INV0020,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ058,Office Park Fitout 58,2021-04-17,25.6,830,21248.0,0.18,3824.64,25072.64,Paid
+INV0021,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ058,Office Park Fitout 58,2021-04-24,24.0,840,20160.0,0.18,3628.8,23788.8,Paid
+INV0022,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ007,Commercial Tower Block 7,2021-04-28,33.7,910,30667.0,0.18,5520.06,36187.06,Overdue
+INV0023,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ058,Office Park Fitout 58,2021-05-01,45.6,796,36297.6,0.18,6533.57,42831.17,Paid
+INV0024,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ048,Hospital Wing Extension 48,2021-05-02,41.7,859,35820.3,0.18,6447.65,42267.95,Paid
+INV0025,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ061,School Renovation 61,2021-05-06,47.9,851,40762.9,0.18,7337.32,48100.22,Pending
+INV0026,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ048,Hospital Wing Extension 48,2021-05-09,20.5,823,16871.5,0.18,3036.87,19908.37,Paid
+INV0027,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ061,School Renovation 61,2021-05-13,40.4,793,32037.2,0.18,5766.7,37803.9,Paid
+INV0028,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ048,Hospital Wing Extension 48,2021-05-16,40.2,867,34853.4,0.18,6273.61,41127.01,Pending
+INV0029,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ007,Commercial Tower Block 7,2021-05-19,41.7,919,38322.3,0.18,6898.01,45220.31,Paid
+INV0030,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ061,School Renovation 61,2021-05-20,26.2,768,20121.6,0.18,3621.89,23743.49,Pending
+INV0031,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ048,Hospital Wing Extension 48,2021-05-23,39.1,871,34056.1,0.18,6130.1,40186.2,Paid
+INV0032,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ061,School Renovation 61,2021-05-27,31.7,741,23489.7,0.18,4228.15,27717.85,Paid
+INV0033,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ020,Hospital Wing Extension 20,2021-05-30,31.4,928,29139.2,0.18,5245.06,34384.26,Pending
+INV0034,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-06-03,24.6,962,23665.2,0.18,4259.74,27924.94,Paid
+INV0035,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ061,School Renovation 61,2021-06-03,41.5,738,30627.0,0.18,5512.86,36139.86,Paid
+INV0036,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ058,Office Park Fitout 58,2021-06-05,34.4,855,29412.0,0.18,5294.16,34706.16,Paid
+INV0037,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ034,School Renovation 34,2021-06-06,27.7,983,27229.1,0.18,4901.24,32130.34,Pending
+INV0038,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ007,Commercial Tower Block 7,2021-06-09,26.8,918,24602.4,0.18,4428.43,29030.83,Paid
+INV0039,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-06-10,29.3,1009,29563.7,0.18,5321.47,34885.17,Overdue
+INV0040,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ061,School Renovation 61,2021-06-10,42.7,755,32238.5,0.18,5802.93,38041.43,Paid
+INV0041,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ020,Hospital Wing Extension 20,2021-06-13,30.3,856,25936.8,0.18,4668.62,30605.42,Paid
+INV0042,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-06-17,31.3,947,29641.1,0.18,5335.4,34976.5,Paid
+INV0043,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ062,Hospital Wing Extension 62,2021-06-18,38.9,743,28902.7,0.18,5202.49,34105.19,Paid
+INV0044,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ034,School Renovation 34,2021-06-20,26.7,914,24403.8,0.18,4392.68,28796.48,Pending
+INV0045,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ020,Hospital Wing Extension 20,2021-06-20,24.3,895,21748.5,0.18,3914.73,25663.23,Paid
+INV0046,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ061,School Renovation 61,2021-06-24,26.1,821,21428.1,0.18,3857.06,25285.16,Paid
+INV0047,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-06-24,31.1,950,29545.0,0.18,5318.1,34863.1,Paid
+INV0048,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ062,Hospital Wing Extension 62,2021-06-25,37.3,823,30697.9,0.18,5525.62,36223.52,Paid
+INV0049,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ034,School Renovation 34,2021-06-27,36.8,981,36100.8,0.18,6498.14,42598.94,Paid
+INV0050,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-07-01,20.1,954,19175.4,0.18,3451.57,22626.97,Paid
+INV0051,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ062,Hospital Wing Extension 62,2021-07-02,39.7,873,34658.1,0.18,6238.46,40896.56,Paid
+INV0052,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ058,Office Park Fitout 58,2021-07-03,47.8,815,38957.0,0.18,7012.26,45969.26,Paid
+INV0053,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ020,Hospital Wing Extension 20,2021-07-04,41.3,820,33866.0,0.18,6095.88,39961.88,Paid
+INV0054,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-07-06,29.6,1016,30073.6,0.18,5413.25,35486.85,Paid
+INV0055,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ007,Commercial Tower Block 7,2021-07-07,25.3,861,21783.3,0.18,3920.99,25704.29,Paid
+INV0056,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-07-08,42.6,916,39021.6,0.18,7023.89,46045.49,Paid
+INV0057,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ062,Hospital Wing Extension 62,2021-07-09,47.5,791,37572.5,0.18,6763.05,44335.55,Paid
+INV0058,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ020,Hospital Wing Extension 20,2021-07-11,30.1,944,28414.4,0.18,5114.59,33528.99,Paid
+INV0059,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ062,Hospital Wing Extension 62,2021-07-16,40.6,878,35646.8,0.18,6416.42,42063.22,Pending
+INV0060,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ058,Office Park Fitout 58,2021-07-17,29.5,847,24986.5,0.18,4497.57,29484.07,Paid
+INV0061,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ020,Hospital Wing Extension 20,2021-07-18,45.3,851,38550.3,0.18,6939.05,45489.35,Paid
+INV0062,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ034,School Renovation 34,2021-07-18,42.8,987,42243.6,0.18,7603.85,49847.45,Paid
+INV0063,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ007,Commercial Tower Block 7,2021-07-21,42.2,823,34730.6,0.18,6251.51,40982.11,Paid
+INV0064,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ061,School Renovation 61,2021-07-22,41.6,833,34652.8,0.18,6237.5,40890.3,Paid
+INV0065,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-07-22,27.3,1025,27982.5,0.18,5036.85,33019.35,Paid
+INV0066,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ062,Hospital Wing Extension 62,2021-07-23,41.1,787,32345.7,0.18,5822.23,38167.93,Paid
+INV0067,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ058,Office Park Fitout 58,2021-07-24,25.7,871,22384.7,0.18,4029.25,26413.95,Paid
+INV0068,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ048,Hospital Wing Extension 48,2021-07-25,30.1,836,25163.6,0.18,4529.45,29693.05,Pending
+INV0069,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ022,Office Park Fitout 22,2021-07-26,26.4,917,24208.8,0.18,4357.58,28566.38,Paid
+INV0070,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-07-27,34.1,1007,34338.7,0.18,6180.97,40519.67,Pending
+INV0071,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ007,Commercial Tower Block 7,2021-07-28,26.8,948,25406.4,0.18,4573.15,29979.55,Paid
+INV0072,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ061,School Renovation 61,2021-07-29,37.6,730,27448.0,0.18,4940.64,32388.64,Pending
+INV0073,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-07-29,36.7,1000,36700.0,0.18,6606.0,43306.0,Paid
+INV0074,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ062,Hospital Wing Extension 62,2021-07-30,34.1,838,28575.8,0.18,5143.64,33719.44,Paid
+INV0075,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ048,Hospital Wing Extension 48,2021-08-01,21.6,798,17236.8,0.18,3102.62,20339.42,Paid
+INV0076,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ020,Hospital Wing Extension 20,2021-08-01,40.1,925,37092.5,0.18,6676.65,43769.15,Paid
+INV0077,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ022,Office Park Fitout 22,2021-08-02,46.2,828,38253.6,0.18,6885.65,45139.25,Paid
+INV0078,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-08-03,25.0,909,22725.0,0.18,4090.5,26815.5,Pending
+INV0079,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ007,Commercial Tower Block 7,2021-08-04,29.6,940,27824.0,0.18,5008.32,32832.32,Paid
+INV0080,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-08-05,43.7,944,41252.8,0.18,7425.5,48678.3,Pending
+INV0081,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ013,Residential Complex Phase 13,2021-08-06,42.6,818,34846.8,0.18,6272.42,41119.22,Paid
+INV0082,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ048,Hospital Wing Extension 48,2021-08-08,43.4,749,32506.6,0.18,5851.19,38357.79,Pending
+INV0083,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ034,School Renovation 34,2021-08-08,25.1,924,23192.4,0.18,4174.63,27367.03,Paid
+INV0084,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ022,Office Park Fitout 22,2021-08-09,37.2,804,29908.8,0.18,5383.58,35292.38,Paid
+INV0085,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-08-10,41.1,923,37935.3,0.18,6828.35,44763.65,Paid
+INV0086,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-08-12,28.3,921,26064.3,0.18,4691.57,30755.87,Paid
+INV0087,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ061,School Renovation 61,2021-08-12,29.3,738,21623.4,0.18,3892.21,25515.61,Paid
+INV0088,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ048,Hospital Wing Extension 48,2021-08-15,22.7,789,17910.3,0.18,3223.85,21134.15,Paid
+INV0089,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ034,School Renovation 34,2021-08-15,40.3,1043,42032.9,0.18,7565.92,49598.82,Paid
+INV0090,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-08-17,36.9,900,33210.0,0.18,5977.8,39187.8,Pending
+INV0091,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-08-19,26.7,929,24804.3,0.18,4464.77,29269.07,Paid
+INV0092,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ013,Residential Complex Phase 13,2021-08-20,36.1,946,34150.6,0.18,6147.11,40297.71,Paid
+INV0093,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ044,Hospital Wing Extension 44,2021-08-20,20.4,917,18706.8,0.18,3367.22,22074.02,Pending
+INV0094,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ034,School Renovation 34,2021-08-22,39.0,985,38415.0,0.18,6914.7,45329.7,Paid
+INV0095,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ048,Hospital Wing Extension 48,2021-08-22,34.7,793,27517.1,0.18,4953.08,32470.18,Paid
+INV0096,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ001,Hospital Wing Extension 1,2021-08-24,36.5,801,29236.5,0.18,5262.57,34499.07,Paid
+INV0097,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-08-24,38.2,1033,39460.6,0.18,7102.91,46563.51,Paid
+INV0098,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-08-26,34.3,1007,34540.1,0.18,6217.22,40757.32,Paid
+INV0099,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ061,School Renovation 61,2021-08-26,39.2,815,31948.0,0.18,5750.64,37698.64,Paid
+INV0100,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ062,Hospital Wing Extension 62,2021-08-27,30.3,746,22603.8,0.18,4068.68,26672.48,Paid
+INV0101,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ034,School Renovation 34,2021-08-29,26.3,978,25721.4,0.18,4629.85,30351.25,Paid
+INV0102,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ049,School Renovation 49,2021-08-30,30.0,847,25410.0,0.18,4573.8,29983.8,Paid
+INV0103,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-08-31,39.5,1009,39855.5,0.18,7173.99,47029.49,Paid
+INV0104,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ007,Commercial Tower Block 7,2021-09-01,41.3,872,36013.6,0.18,6482.45,42496.05,Overdue
+INV0105,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-09-02,31.8,1024,32563.2,0.18,5861.38,38424.58,Paid
+INV0106,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ044,Hospital Wing Extension 44,2021-09-03,47.0,970,45590.0,0.18,8206.2,53796.2,Paid
+INV0107,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-09-07,42.1,997,41973.7,0.18,7555.27,49528.97,Paid
+INV0108,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ044,Hospital Wing Extension 44,2021-09-10,32.7,1003,32798.1,0.18,5903.66,38701.76,Paid
+INV0109,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ013,Residential Complex Phase 13,2021-09-10,22.5,827,18607.5,0.18,3349.35,21956.85,Paid
+INV0110,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ022,Office Park Fitout 22,2021-09-13,26.6,947,25190.2,0.18,4534.24,29724.44,Paid
+INV0111,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-09-14,45.4,1047,47533.8,0.18,8556.08,56089.88,Paid
+INV0112,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ064,Hospital Wing Extension 64,2021-09-15,32.4,836,27086.4,0.18,4875.55,31961.95,Pending
+INV0113,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-09-16,23.9,980,23422.0,0.18,4215.96,27637.96,Pending
+INV0114,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ044,Hospital Wing Extension 44,2021-09-17,31.4,927,29107.8,0.18,5239.4,34347.2,Paid
+INV0115,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ049,School Renovation 49,2021-09-20,29.9,810,24219.0,0.18,4359.42,28578.42,Paid
+INV0116,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-09-21,33.4,959,32030.6,0.18,5765.51,37796.11,Pending
+INV0117,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ001,Hospital Wing Extension 1,2021-09-21,44.7,947,42330.9,0.18,7619.56,49950.46,Paid
+INV0118,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ064,Hospital Wing Extension 64,2021-09-22,42.6,838,35698.8,0.18,6425.78,42124.58,Paid
+INV0119,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ022,Office Park Fitout 22,2021-09-27,47.6,933,44410.8,0.18,7993.94,52404.74,Paid
+INV0120,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-09-30,30.8,1043,32124.4,0.18,5782.39,37906.79,Paid
+INV0121,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ022,Office Park Fitout 22,2021-10-04,21.7,844,18314.8,0.18,3296.66,21611.46,Paid
+INV0122,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-10-05,35.2,965,33968.0,0.18,6114.24,40082.24,Paid
+INV0123,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ001,Hospital Wing Extension 1,2021-10-05,29.9,905,27059.5,0.18,4870.71,31930.21,Paid
+INV0124,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ013,Residential Complex Phase 13,2021-10-08,40.4,837,33814.8,0.18,6086.66,39901.46,Paid
+INV0125,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ044,Hospital Wing Extension 44,2021-10-08,30.6,1023,31303.8,0.18,5634.68,36938.48,Paid
+INV0126,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ022,Office Park Fitout 22,2021-10-11,33.9,888,30103.2,0.18,5418.58,35521.78,Pending
+INV0127,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-10-12,42.1,1047,44078.7,0.18,7934.17,52012.87,Paid
+INV0128,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ001,Hospital Wing Extension 1,2021-10-12,38.9,825,32092.5,0.18,5776.65,37869.15,Paid
+INV0129,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2021-10-13,27.4,889,24358.6,0.18,4384.55,28743.15,Pending
+INV0130,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ038,Hospital Wing Extension 38,2021-10-13,34.2,1020,34884.0,0.18,6279.12,41163.12,Pending
+INV0131,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-10-14,24.7,1044,25786.8,0.18,4641.62,30428.42,Paid
+INV0132,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ044,Hospital Wing Extension 44,2021-10-15,46.9,1017,47697.3,0.18,8585.51,56282.81,Paid
+INV0133,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ042,Highway Rest Stop 42,2021-10-18,24.5,1044,25578.0,0.18,4604.04,30182.04,Pending
+INV0134,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ049,School Renovation 49,2021-10-18,46.9,730,34237.0,0.18,6162.66,40399.66,Paid
+INV0135,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-10-19,30.5,952,29036.0,0.18,5226.48,34262.48,Paid
+INV0136,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ001,Hospital Wing Extension 1,2021-10-19,42.4,827,35064.8,0.18,6311.66,41376.46,Paid
+INV0137,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2021-10-20,30.3,840,25452.0,0.18,4581.36,30033.36,Paid
+INV0138,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ038,Hospital Wing Extension 38,2021-10-20,22.1,1025,22652.5,0.18,4077.45,26729.95,Paid
+INV0139,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-10-21,28.2,970,27354.0,0.18,4923.72,32277.72,Paid
+INV0140,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ013,Residential Complex Phase 13,2021-10-22,25.0,926,23150.0,0.18,4167.0,27317.0,Paid
+INV0141,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ022,Office Park Fitout 22,2021-10-25,28.4,847,24054.8,0.18,4329.86,28384.66,Paid
+INV0142,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-10-26,30.1,939,28263.9,0.18,5087.5,33351.4,Paid
+INV0143,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2021-10-27,28.5,935,26647.5,0.18,4796.55,31444.05,Paid
+INV0144,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ064,Hospital Wing Extension 64,2021-10-27,27.7,774,21439.8,0.18,3859.16,25298.96,Paid
+INV0145,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-10-28,41.9,1044,43743.6,0.18,7873.85,51617.45,Paid
+INV0146,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ049,School Renovation 49,2021-11-01,20.2,786,15877.2,0.18,2857.9,18735.1,Paid
+INV0147,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ022,Office Park Fitout 22,2021-11-01,43.8,876,38368.8,0.18,6906.38,45275.18,Pending
+INV0148,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2021-11-03,28.4,826,23458.4,0.18,4222.51,27680.91,Pending
+INV0149,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-11-04,35.4,928,32851.2,0.18,5913.22,38764.42,Paid
+INV0150,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ044,Hospital Wing Extension 44,2021-11-05,47.8,958,45792.4,0.18,8242.63,54035.03,Pending
+INV0151,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ013,Residential Complex Phase 13,2021-11-05,29.0,880,25520.0,0.18,4593.6,30113.6,Paid
+INV0152,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ049,School Renovation 49,2021-11-08,41.6,800,33280.0,0.18,5990.4,39270.4,Pending
+INV0153,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ042,Highway Rest Stop 42,2021-11-08,26.5,967,25625.5,0.18,4612.59,30238.09,Paid
+INV0154,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ038,Hospital Wing Extension 38,2021-11-10,36.0,922,33192.0,0.18,5974.56,39166.56,Pending
+INV0155,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ064,Hospital Wing Extension 64,2021-11-10,28.1,855,24025.5,0.18,4324.59,28350.09,Paid
+INV0156,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2021-11-10,23.2,827,19186.4,0.18,3453.55,22639.95,Paid
+INV0157,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ044,Hospital Wing Extension 44,2021-11-12,29.9,1037,31006.3,0.18,5581.13,36587.43,Paid
+INV0158,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ022,Office Park Fitout 22,2021-11-15,35.6,834,29690.4,0.18,5344.27,35034.67,Paid
+INV0159,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-11-16,41.9,1023,42863.7,0.18,7715.47,50579.17,Paid
+INV0160,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2021-11-17,27.9,853,23798.7,0.18,4283.77,28082.47,Paid
+INV0161,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ044,Hospital Wing Extension 44,2021-11-19,27.0,923,24921.0,0.18,4485.78,29406.78,Paid
+INV0162,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ013,Residential Complex Phase 13,2021-11-19,28.5,870,24795.0,0.18,4463.1,29258.1,Paid
+INV0163,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ022,Office Park Fitout 22,2021-11-22,29.2,820,23944.0,0.18,4309.92,28253.92,Pending
+INV0164,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ042,Highway Rest Stop 42,2021-11-22,45.4,992,45036.8,0.18,8106.62,53143.42,Paid
+INV0165,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-11-23,33.5,978,32763.0,0.18,5897.34,38660.34,Paid
+INV0166,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ064,Hospital Wing Extension 64,2021-11-24,26.3,730,19199.0,0.18,3455.82,22654.82,Paid
+INV0167,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-11-25,22.9,963,22052.7,0.18,3969.49,26022.19,Paid
+INV0168,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ013,Residential Complex Phase 13,2021-11-26,22.1,918,20287.8,0.18,3651.8,23939.6,Paid
+INV0169,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ049,School Renovation 49,2021-11-29,23.9,823,19669.7,0.18,3540.55,23210.25,Pending
+INV0170,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ042,Highway Rest Stop 42,2021-11-29,44.7,910,40677.0,0.18,7321.86,47998.86,Overdue
+INV0171,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ022,Office Park Fitout 22,2021-11-29,22.6,848,19164.8,0.18,3449.66,22614.46,Paid
+INV0172,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ038,Hospital Wing Extension 38,2021-12-01,21.0,1040,21840.0,0.18,3931.2,25771.2,Paid
+INV0173,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ028,Highway Rest Stop 28,2021-12-01,32.4,955,30942.0,0.18,5569.56,36511.56,Paid
+INV0174,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2021-12-01,45.4,813,36910.2,0.18,6643.84,43554.04,Paid
+INV0175,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ064,Hospital Wing Extension 64,2021-12-01,37.9,850,32215.0,0.18,5798.7,38013.7,Paid
+INV0176,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ026,Hospital Wing Extension 26,2021-12-02,32.6,989,32241.4,0.18,5803.45,38044.85,Pending
+INV0177,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ066,School Renovation 66,2021-12-05,23.2,802,18606.4,0.18,3349.15,21955.55,Paid
+INV0178,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ064,Hospital Wing Extension 64,2021-12-08,28.1,775,21777.5,0.18,3919.95,25697.45,Paid
+INV0179,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2021-12-08,27.7,800,22160.0,0.18,3988.8,26148.8,Paid
+INV0180,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ013,Residential Complex Phase 13,2021-12-10,22.1,823,18188.3,0.18,3273.89,21462.19,Paid
+INV0181,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ057,School Renovation 57,2021-12-11,20.3,846,17173.8,0.18,3091.28,20265.08,Paid
+INV0182,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ049,School Renovation 49,2021-12-13,45.7,749,34229.3,0.18,6161.27,40390.57,Paid
+INV0183,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2021-12-15,47.4,841,39863.4,0.18,7175.41,47038.81,Paid
+INV0184,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ064,Hospital Wing Extension 64,2021-12-15,26.9,760,20444.0,0.18,3679.92,24123.92,Paid
+INV0185,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ057,School Renovation 57,2021-12-18,40.5,837,33898.5,0.18,6101.73,40000.23,Paid
+INV0186,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ042,Highway Rest Stop 42,2021-12-20,38.3,993,38031.9,0.18,6845.74,44877.64,Paid
+INV0187,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ049,School Renovation 49,2021-12-20,24.8,877,21749.6,0.18,3914.93,25664.53,Pending
+INV0188,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ022,Office Park Fitout 22,2021-12-20,45.4,877,39815.8,0.18,7166.84,46982.64,Overdue
+INV0189,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-12-21,35.4,913,32320.2,0.18,5817.64,38137.84,Paid
+INV0190,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2021-12-22,32.0,802,25664.0,0.18,4619.52,30283.52,Paid
+INV0191,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ028,Highway Rest Stop 28,2021-12-22,42.2,963,40638.6,0.18,7314.95,47953.55,Paid
+INV0192,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ038,Hospital Wing Extension 38,2021-12-22,38.3,1016,38912.8,0.18,7004.3,45917.1,Overdue
+INV0193,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ057,School Renovation 57,2021-12-25,28.2,772,21770.4,0.18,3918.67,25689.07,Paid
+INV0194,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2021-12-28,20.1,923,18552.3,0.18,3339.41,21891.71,Pending
+INV0195,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ038,Hospital Wing Extension 38,2021-12-29,21.5,957,20575.5,0.18,3703.59,24279.09,Pending
+INV0196,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2021-12-29,39.3,838,32933.4,0.18,5928.01,38861.41,Paid
+INV0197,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ057,School Renovation 57,2022-01-01,41.0,874,35834.0,0.18,6450.12,42284.12,Paid
+INV0198,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ042,Highway Rest Stop 42,2022-01-03,34.5,990,34155.0,0.18,6147.9,40302.9,Pending
+INV0199,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2022-01-04,36.8,922,33929.6,0.18,6107.33,40036.93,Paid
+INV0200,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ057,School Renovation 57,2022-01-08,36.2,876,31711.2,0.18,5708.02,37419.22,Paid
+INV0201,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ049,School Renovation 49,2022-01-10,45.8,815,37327.0,0.18,6718.86,44045.86,Paid
+INV0202,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ010,Highway Rest Stop 10,2022-01-11,22.8,825,18810.0,0.18,3385.8,22195.8,Paid
+INV0203,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2022-01-11,22.2,909,20179.8,0.18,3632.36,23812.16,Paid
+INV0204,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ028,Highway Rest Stop 28,2022-01-12,43.7,977,42694.9,0.18,7685.08,50379.98,Paid
+INV0205,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ038,Hospital Wing Extension 38,2022-01-12,32.7,924,30214.8,0.18,5438.66,35653.46,Paid
+INV0206,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ057,School Renovation 57,2022-01-15,42.6,736,31353.6,0.18,5643.65,36997.25,Paid
+INV0207,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ049,School Renovation 49,2022-01-17,31.7,760,24092.0,0.18,4336.56,28428.56,Pending
+INV0208,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ042,Highway Rest Stop 42,2022-01-17,24.6,919,22607.4,0.18,4069.33,26676.73,Paid
+INV0209,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2022-01-18,31.2,1033,32229.6,0.18,5801.33,38030.93,Paid
+INV0210,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ010,Highway Rest Stop 10,2022-01-18,45.3,811,36738.3,0.18,6612.89,43351.19,Paid
+INV0211,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2022-01-19,46.1,810,37341.0,0.18,6721.38,44062.38,Pending
+INV0212,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ049,School Renovation 49,2022-01-24,38.3,732,28035.6,0.18,5046.41,33082.01,Paid
+INV0213,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2022-01-25,21.6,944,20390.4,0.18,3670.27,24060.67,Paid
+INV0214,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ038,Hospital Wing Extension 38,2022-01-26,23.0,942,21666.0,0.18,3899.88,25565.88,Paid
+INV0215,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ066,School Renovation 66,2022-01-30,24.7,823,20328.1,0.18,3659.06,23987.16,Overdue
+INV0216,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ042,Highway Rest Stop 42,2022-01-31,23.3,958,22321.4,0.18,4017.85,26339.25,Paid
+INV0217,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ010,Highway Rest Stop 10,2022-02-01,32.1,862,27670.2,0.18,4980.64,32650.84,Paid
+INV0218,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2022-02-02,44.5,839,37335.5,0.18,6720.39,44055.89,Pending
+INV0219,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ066,School Renovation 66,2022-02-06,36.7,833,30571.1,0.18,5502.8,36073.9,Paid
+INV0220,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ042,Highway Rest Stop 42,2022-02-07,23.2,1022,23710.4,0.18,4267.87,27978.27,Paid
+INV0221,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ010,Highway Rest Stop 10,2022-02-08,42.2,843,35574.6,0.18,6403.43,41978.03,Paid
+INV0222,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ028,Highway Rest Stop 28,2022-02-09,37.9,918,34792.2,0.18,6262.6,41054.8,Paid
+INV0223,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2022-02-09,24.6,845,20787.0,0.18,3741.66,24528.66,Pending
+INV0224,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ066,School Renovation 66,2022-02-13,40.3,801,32280.3,0.18,5810.45,38090.75,Paid
+INV0225,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ042,Highway Rest Stop 42,2022-02-14,38.1,1005,38290.5,0.18,6892.29,45182.79,Paid
+INV0226,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2022-02-15,34.4,959,32989.6,0.18,5938.13,38927.73,Paid
+INV0227,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ010,Highway Rest Stop 10,2022-02-15,30.7,861,26432.7,0.18,4757.89,31190.59,Paid
+INV0228,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-02-16,37.6,764,28726.4,0.18,5170.75,33897.15,Paid
+INV0229,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ043,Residential Complex Phase 43,2022-02-22,30.1,900,27090.0,0.18,4876.2,31966.2,Overdue
+INV0230,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ028,Highway Rest Stop 28,2022-02-23,35.9,993,35648.7,0.18,6416.77,42065.47,Paid
+INV0231,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2022-02-23,29.3,905,26516.5,0.18,4772.97,31289.47,Pending
+INV0232,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ057,School Renovation 57,2022-02-26,24.9,790,19671.0,0.18,3540.78,23211.78,Paid
+INV0233,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ056,Office Park Fitout 56,2022-02-26,30.1,836,25163.6,0.18,4529.45,29693.05,Paid
+INV0234,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ066,School Renovation 66,2022-02-27,46.6,854,39796.4,0.18,7163.35,46959.75,Paid
+INV0235,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ049,School Renovation 49,2022-02-28,31.0,763,23653.0,0.18,4257.54,27910.54,Paid
+INV0236,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2022-03-02,42.7,868,37063.6,0.18,6671.45,43735.05,Paid
+INV0237,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ028,Highway Rest Stop 28,2022-03-02,33.2,918,30477.6,0.18,5485.97,35963.57,Paid
+INV0238,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ056,Office Park Fitout 56,2022-03-05,38.8,764,29643.2,0.18,5335.78,34978.98,Paid
+INV0239,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ057,School Renovation 57,2022-03-05,44.1,817,36029.7,0.18,6485.35,42515.05,Overdue
+INV0240,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ066,School Renovation 66,2022-03-06,32.7,761,24884.7,0.18,4479.25,29363.95,Paid
+INV0241,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ049,School Renovation 49,2022-03-07,40.9,870,35583.0,0.18,6404.94,41987.94,Paid
+INV0242,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ042,Highway Rest Stop 42,2022-03-07,21.6,966,20865.6,0.18,3755.81,24621.41,Pending
+INV0243,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-03-09,42.2,811,34224.2,0.18,6160.36,40384.56,Paid
+INV0244,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2022-03-09,30.7,809,24836.3,0.18,4470.53,29306.83,Pending
+INV0245,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ056,Office Park Fitout 56,2022-03-12,24.0,854,20496.0,0.18,3689.28,24185.28,Paid
+INV0246,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ057,School Renovation 57,2022-03-12,36.7,769,28222.3,0.18,5080.01,33302.31,Pending
+INV0247,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ066,School Renovation 66,2022-03-13,37.6,764,28726.4,0.18,5170.75,33897.15,Paid
+INV0248,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ042,Highway Rest Stop 42,2022-03-14,31.4,1044,32781.6,0.18,5900.69,38682.29,Paid
+INV0249,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-03-16,23.7,774,18343.8,0.18,3301.88,21645.68,Paid
+INV0250,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2022-03-16,42.9,917,39339.3,0.18,7081.07,46420.37,Paid
+INV0251,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ056,Office Park Fitout 56,2022-03-19,23.8,765,18207.0,0.18,3277.26,21484.26,Paid
+INV0252,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ066,School Renovation 66,2022-03-20,43.2,857,37022.4,0.18,6664.03,43686.43,Paid
+INV0253,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ049,School Renovation 49,2022-03-21,41.7,763,31817.1,0.18,5727.08,37544.18,Paid
+INV0254,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ010,Highway Rest Stop 10,2022-03-22,28.5,898,25593.0,0.18,4606.74,30199.74,Pending
+INV0255,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ028,Highway Rest Stop 28,2022-03-23,28.0,1028,28784.0,0.18,5181.12,33965.12,Paid
+INV0256,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-03-23,42.4,780,33072.0,0.18,5952.96,39024.96,Paid
+INV0257,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ006,School Renovation 6,2022-03-24,35.2,906,31891.2,0.18,5740.42,37631.62,Paid
+INV0258,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ057,School Renovation 57,2022-03-26,37.9,783,29675.7,0.18,5341.63,35017.33,Paid
+INV0259,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ066,School Renovation 66,2022-03-27,30.7,813,24959.1,0.18,4492.64,29451.74,Paid
+INV0260,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ049,School Renovation 49,2022-03-28,25.5,831,21190.5,0.18,3814.29,25004.79,Paid
+INV0261,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2022-03-30,29.2,817,23856.4,0.18,4294.15,28150.55,Overdue
+INV0262,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-03-30,31.0,826,25606.0,0.18,4609.08,30215.08,Pending
+INV0263,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-03-31,42.4,828,35107.2,0.18,6319.3,41426.5,Paid
+INV0264,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ057,School Renovation 57,2022-04-02,21.5,797,17135.5,0.18,3084.39,20219.89,Paid
+INV0265,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ066,School Renovation 66,2022-04-03,22.7,749,17002.3,0.18,3060.41,20062.71,Paid
+INV0266,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ042,Highway Rest Stop 42,2022-04-04,43.3,936,40528.8,0.18,7295.18,47823.98,Paid
+INV0267,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ028,Highway Rest Stop 28,2022-04-06,22.3,920,20516.0,0.18,3692.88,24208.88,Paid
+INV0268,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ056,Office Park Fitout 56,2022-04-09,31.9,731,23318.9,0.18,4197.4,27516.3,Paid
+INV0269,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ066,School Renovation 66,2022-04-10,33.8,849,28696.2,0.18,5165.32,33861.52,Paid
+INV0270,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ042,Highway Rest Stop 42,2022-04-11,25.1,1030,25853.0,0.18,4653.54,30506.54,Paid
+INV0271,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ010,Highway Rest Stop 10,2022-04-12,47.4,901,42707.4,0.18,7687.33,50394.73,Paid
+INV0272,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ073,Office Park Fitout 73,2022-04-13,40.6,850,34510.0,0.18,6211.8,40721.8,Paid
+INV0273,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ028,Highway Rest Stop 28,2022-04-13,42.6,1037,44176.2,0.18,7951.72,52127.92,Paid
+INV0274,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ006,School Renovation 6,2022-04-14,36.1,922,33284.2,0.18,5991.16,39275.36,Paid
+INV0275,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-04-15,44.9,941,42250.9,0.18,7605.16,49856.06,Paid
+INV0276,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ056,Office Park Fitout 56,2022-04-16,26.6,858,22822.8,0.18,4108.1,26930.9,Paid
+INV0277,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ057,School Renovation 57,2022-04-16,31.2,807,25178.4,0.18,4532.11,29710.51,Paid
+INV0278,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ006,School Renovation 6,2022-04-21,41.1,907,37277.7,0.18,6709.99,43987.69,Paid
+INV0279,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-04-21,26.7,882,23549.4,0.18,4238.89,27788.29,Paid
+INV0280,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-04-22,45.1,923,41627.3,0.18,7492.91,49120.21,Paid
+INV0281,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ010,Highway Rest Stop 10,2022-04-26,43.3,873,37800.9,0.18,6804.16,44605.06,Paid
+INV0282,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2022-04-27,29.7,880,26136.0,0.18,4704.48,30840.48,Paid
+INV0283,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-04-27,36.8,768,28262.4,0.18,5087.23,33349.63,Paid
+INV0284,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-04-28,23.5,907,21314.5,0.18,3836.61,25151.11,Paid
+INV0285,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-04-29,45.0,907,40815.0,0.18,7346.7,48161.7,Paid
+INV0286,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ057,School Renovation 57,2022-04-30,33.3,767,25541.1,0.18,4597.4,30138.5,Paid
+INV0287,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ073,Office Park Fitout 73,2022-05-04,24.9,770,19173.0,0.18,3451.14,22624.14,Paid
+INV0288,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-05-04,46.5,760,35340.0,0.18,6361.2,41701.2,Paid
+INV0289,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ006,School Renovation 6,2022-05-05,33.6,899,30206.4,0.18,5437.15,35643.55,Paid
+INV0290,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-05-06,37.0,1011,37407.0,0.18,6733.26,44140.26,Paid
+INV0291,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ010,Highway Rest Stop 10,2022-05-10,39.0,835,32565.0,0.18,5861.7,38426.7,Paid
+INV0292,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ006,School Renovation 6,2022-05-12,31.3,842,26354.6,0.18,4743.83,31098.43,Pending
+INV0293,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ056,Office Park Fitout 56,2022-05-14,41.8,849,35488.2,0.18,6387.88,41876.08,Paid
+INV0294,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ057,School Renovation 57,2022-05-14,34.8,740,25752.0,0.18,4635.36,30387.36,Paid
+INV0295,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ010,Highway Rest Stop 10,2022-05-17,38.1,879,33489.9,0.18,6028.18,39518.08,Paid
+INV0296,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-05-18,26.3,782,20566.6,0.18,3701.99,24268.59,Paid
+INV0297,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ003,Residential Complex Phase 3,2022-05-18,34.6,937,32420.2,0.18,5835.64,38255.84,Paid
+INV0298,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ073,Office Park Fitout 73,2022-05-18,47.8,807,38574.6,0.18,6943.43,45518.03,Paid
+INV0299,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-05-19,46.5,811,37711.5,0.18,6788.07,44499.57,Paid
+INV0300,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ006,School Renovation 6,2022-05-19,47.5,936,44460.0,0.18,8002.8,52462.8,Paid
+INV0301,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-05-20,25.3,1041,26337.3,0.18,4740.71,31078.01,Paid
+INV0302,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ056,Office Park Fitout 56,2022-05-21,37.1,792,29383.2,0.18,5288.98,34672.18,Paid
+INV0303,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ057,School Renovation 57,2022-05-21,29.9,840,25116.0,0.18,4520.88,29636.88,Paid
+INV0304,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ073,Office Park Fitout 73,2022-05-25,48.0,821,39408.0,0.18,7093.44,46501.44,Pending
+INV0305,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-05-26,38.4,877,33676.8,0.18,6061.82,39738.62,Paid
+INV0306,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-05-27,27.4,972,26632.8,0.18,4793.9,31426.7,Paid
+INV0307,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ057,School Renovation 57,2022-05-28,27.6,799,22052.4,0.18,3969.43,26021.83,Paid
+INV0308,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ010,Highway Rest Stop 10,2022-05-31,23.7,875,20737.5,0.18,3732.75,24470.25,Paid
+INV0309,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ073,Office Park Fitout 73,2022-06-01,24.4,858,20935.2,0.18,3768.34,24703.54,Paid
+INV0310,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-06-01,32.1,782,25102.2,0.18,4518.4,29620.6,Paid
+INV0311,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ006,School Renovation 6,2022-06-02,44.3,846,37477.8,0.18,6746.0,44223.8,Paid
+INV0312,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-06-02,21.7,922,20007.4,0.18,3601.33,23608.73,Pending
+INV0313,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ010,Highway Rest Stop 10,2022-06-07,25.6,938,24012.8,0.18,4322.3,28335.1,Pending
+INV0314,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-06-08,27.9,778,21706.2,0.18,3907.12,25613.32,Paid
+INV0315,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-06-09,23.0,913,20999.0,0.18,3779.82,24778.82,Paid
+INV0316,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-06-15,24.1,804,19376.4,0.18,3487.75,22864.15,Overdue
+INV0317,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ073,Office Park Fitout 73,2022-06-15,37.3,760,28348.0,0.18,5102.64,33450.64,Paid
+INV0318,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-06-17,32.0,975,31200.0,0.18,5616.0,36816.0,Pending
+INV0319,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ073,Office Park Fitout 73,2022-06-22,47.8,820,39196.0,0.18,7055.28,46251.28,Paid
+INV0320,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-06-22,32.6,793,25851.8,0.18,4653.32,30505.12,Paid
+INV0321,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-06-24,33.4,924,30861.6,0.18,5555.09,36416.69,Paid
+INV0322,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ053,Commercial Tower Block 53,2022-06-24,45.1,781,35223.1,0.18,6340.16,41563.26,Pending
+INV0323,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2022-06-26,43.2,835,36072.0,0.18,6492.96,42564.96,Paid
+INV0324,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ010,Highway Rest Stop 10,2022-06-28,44.4,829,36807.6,0.18,6625.37,43432.97,Paid
+INV0325,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ073,Office Park Fitout 73,2022-06-29,35.6,768,27340.8,0.18,4921.34,32262.14,Pending
+INV0326,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-06-29,32.8,732,24009.6,0.18,4321.73,28331.33,Paid
+INV0327,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ050,Hospital Wing Extension 50,2022-07-01,37.2,864,32140.8,0.18,5785.34,37926.14,Paid
+INV0328,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-07-06,47.3,831,39306.3,0.18,7075.13,46381.43,Paid
+INV0329,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ053,Commercial Tower Block 53,2022-07-08,38.2,771,29452.2,0.18,5301.4,34753.6,Paid
+INV0330,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2022-07-10,24.2,935,22627.0,0.18,4072.86,26699.86,Paid
+INV0331,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2022-07-14,41.9,966,40475.4,0.18,7285.57,47760.97,Paid
+INV0332,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-07-14,43.9,941,41309.9,0.18,7435.78,48745.68,Paid
+INV0333,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-07-15,33.2,967,32104.4,0.18,5778.79,37883.19,Paid
+INV0334,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ053,Commercial Tower Block 53,2022-07-15,23.2,845,19604.0,0.18,3528.72,23132.72,Paid
+INV0335,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2022-07-15,36.0,943,33948.0,0.18,6110.64,40058.64,Paid
+INV0336,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2022-07-17,26.7,831,22187.7,0.18,3993.79,26181.49,Paid
+INV0337,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ002,Commercial Tower Block 2,2022-07-18,44.5,819,36445.5,0.18,6560.19,43005.69,Paid
+INV0338,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ006,School Renovation 6,2022-07-21,21.1,807,17027.7,0.18,3064.99,20092.69,Pending
+INV0339,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-07-21,32.6,858,27970.8,0.18,5034.74,33005.54,Paid
+INV0340,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2022-07-21,41.9,968,40559.2,0.18,7300.66,47859.86,Paid
+INV0341,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ050,Hospital Wing Extension 50,2022-07-22,31.9,819,26126.1,0.18,4702.7,30828.8,Paid
+INV0342,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2022-07-22,27.5,968,26620.0,0.18,4791.6,31411.6,Paid
+INV0343,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2022-07-24,42.2,917,38697.4,0.18,6965.53,45662.93,Paid
+INV0344,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2022-07-24,33.1,877,29028.7,0.18,5225.17,34253.87,Paid
+INV0345,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-07-28,31.2,824,25708.8,0.18,4627.58,30336.38,Paid
+INV0346,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-07-29,27.4,1019,27920.6,0.18,5025.71,32946.31,Paid
+INV0347,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ053,Commercial Tower Block 53,2022-07-29,40.4,860,34744.0,0.18,6253.92,40997.92,Paid
+INV0348,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2022-07-31,34.0,926,31484.0,0.18,5667.12,37151.12,Paid
+INV0349,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ002,Commercial Tower Block 2,2022-08-01,20.4,823,16789.2,0.18,3022.06,19811.26,Pending
+INV0350,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-08-03,30.7,831,25511.7,0.18,4592.11,30103.81,Paid
+INV0351,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-08-04,27.1,839,22736.9,0.18,4092.64,26829.54,Paid
+INV0352,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2022-08-04,29.4,1009,29664.6,0.18,5339.63,35004.23,Paid
+INV0353,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2022-08-05,31.8,1023,32531.4,0.18,5855.65,38387.05,Paid
+INV0354,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-08-05,35.8,938,33580.4,0.18,6044.47,39624.87,Paid
+INV0355,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-08-11,22.6,821,18554.6,0.18,3339.83,21894.43,Paid
+INV0356,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ021,Commercial Tower Block 21,2022-08-16,35.8,943,33759.4,0.18,6076.69,39836.09,Paid
+INV0357,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-08-19,41.2,958,39469.6,0.18,7104.53,46574.13,Paid
+INV0358,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2022-08-19,23.0,977,22471.0,0.18,4044.78,26515.78,Paid
+INV0359,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ050,Hospital Wing Extension 50,2022-08-19,41.2,751,30941.2,0.18,5569.42,36510.62,Paid
+INV0360,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2022-08-21,36.0,847,30492.0,0.18,5488.56,35980.56,Paid
+INV0361,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2022-08-24,34.0,878,29852.0,0.18,5373.36,35225.36,Paid
+INV0362,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-08-24,28.9,865,24998.5,0.18,4499.73,29498.23,Paid
+INV0363,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-08-25,42.7,942,40223.4,0.18,7240.21,47463.61,Paid
+INV0364,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2022-08-25,21.6,1045,22572.0,0.18,4062.96,26634.96,Paid
+INV0365,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-08-26,42.9,1007,43200.3,0.18,7776.05,50976.35,Overdue
+INV0366,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ053,Commercial Tower Block 53,2022-08-26,41.5,844,35026.0,0.18,6304.68,41330.68,Paid
+INV0367,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2022-08-26,43.6,997,43469.2,0.18,7824.46,51293.66,Pending
+INV0368,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ002,Commercial Tower Block 2,2022-08-29,40.5,942,38151.0,0.18,6867.18,45018.18,Paid
+INV0369,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-08-31,28.8,762,21945.6,0.18,3950.21,25895.81,Paid
+INV0370,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2022-09-01,41.7,1046,43618.2,0.18,7851.28,51469.48,Paid
+INV0371,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ053,Commercial Tower Block 53,2022-09-02,45.2,781,35301.2,0.18,6354.22,41655.42,Paid
+INV0372,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2022-09-02,29.4,934,27459.6,0.18,4942.73,32402.33,Paid
+INV0373,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2022-09-04,43.0,947,40721.0,0.18,7329.78,48050.78,Paid
+INV0374,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2022-09-04,21.9,934,20454.6,0.18,3681.83,24136.43,Paid
+INV0375,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ055,Hospital Wing Extension 55,2022-09-04,27.6,802,22135.2,0.18,3984.34,26119.54,Paid
+INV0376,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ021,Commercial Tower Block 21,2022-09-06,22.0,908,19976.0,0.18,3595.68,23571.68,Paid
+INV0377,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2022-09-07,32.8,861,28240.8,0.18,5083.34,33324.14,Paid
+INV0378,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-09-07,27.9,822,22933.8,0.18,4128.08,27061.88,Pending
+INV0379,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-09-09,22.2,908,20157.6,0.18,3628.37,23785.97,Paid
+INV0380,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ050,Hospital Wing Extension 50,2022-09-09,23.1,845,19519.5,0.18,3513.51,23033.01,Paid
+INV0381,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2022-09-11,33.2,913,30311.6,0.18,5456.09,35767.69,Pending
+INV0382,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ055,Hospital Wing Extension 55,2022-09-11,28.7,816,23419.2,0.18,4215.46,27634.66,Paid
+INV0383,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-09-15,47.1,879,41400.9,0.18,7452.16,48853.06,Paid
+INV0384,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2022-09-15,20.1,903,18150.3,0.18,3267.05,21417.35,Paid
+INV0385,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2022-09-16,47.1,974,45875.4,0.18,8257.57,54132.97,Paid
+INV0386,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-09-16,42.4,937,39728.8,0.18,7151.18,46879.98,Paid
+INV0387,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ053,Commercial Tower Block 53,2022-09-16,20.2,856,17291.2,0.18,3112.42,20403.62,Paid
+INV0388,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2022-09-18,37.8,895,33831.0,0.18,6089.58,39920.58,Paid
+INV0389,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2022-09-18,36.4,925,33670.0,0.18,6060.6,39730.6,Overdue
+INV0390,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ002,Commercial Tower Block 2,2022-09-19,34.1,935,31883.5,0.18,5739.03,37622.53,Paid
+INV0391,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2022-09-21,38.8,873,33872.4,0.18,6097.03,39969.43,Paid
+INV0392,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-09-21,24.6,855,21033.0,0.18,3785.94,24818.94,Paid
+INV0393,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-09-22,26.0,923,23998.0,0.18,4319.64,28317.64,Paid
+INV0394,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-09-23,24.8,942,23361.6,0.18,4205.09,27566.69,Overdue
+INV0395,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2022-09-25,31.4,882,27694.8,0.18,4985.06,32679.86,Paid
+INV0396,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ021,Commercial Tower Block 21,2022-09-27,28.0,846,23688.0,0.18,4263.84,27951.84,Paid
+INV0397,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2022-09-28,32.1,867,27830.7,0.18,5009.53,32840.23,Paid
+INV0398,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ069,Office Park Fitout 69,2022-09-28,43.9,842,36963.8,0.18,6653.48,43617.28,Paid
+INV0399,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2022-09-29,21.0,1007,21147.0,0.18,3806.46,24953.46,Paid
+INV0400,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2022-09-30,42.0,993,41706.0,0.18,7507.08,49213.08,Paid
+INV0401,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-09-30,23.5,1008,23688.0,0.18,4263.84,27951.84,Paid
+INV0402,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ053,Commercial Tower Block 53,2022-09-30,20.2,870,17574.0,0.18,3163.32,20737.32,Paid
+INV0403,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2022-10-02,29.2,926,27039.2,0.18,4867.06,31906.26,Paid
+INV0404,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ021,Commercial Tower Block 21,2022-10-04,47.4,907,42991.8,0.18,7738.52,50730.32,Paid
+INV0405,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2022-10-05,30.2,902,27240.4,0.18,4903.27,32143.67,Paid
+INV0406,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-10-06,30.3,871,26391.3,0.18,4750.43,31141.73,Paid
+INV0407,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ035,Hospital Wing Extension 35,2022-10-07,33.2,1049,34826.8,0.18,6268.82,41095.62,Paid
+INV0408,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ050,Hospital Wing Extension 50,2022-10-07,34.8,795,27666.0,0.18,4979.88,32645.88,Paid
+INV0409,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2022-10-07,36.6,1039,38027.4,0.18,6844.93,44872.33,Paid
+INV0410,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ055,Hospital Wing Extension 55,2022-10-09,25.0,844,21100.0,0.18,3798.0,24898.0,Paid
+INV0411,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2022-10-09,29.3,811,23762.3,0.18,4277.21,28039.51,Paid
+INV0412,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ021,Commercial Tower Block 21,2022-10-11,32.6,896,29209.6,0.18,5257.73,34467.33,Paid
+INV0413,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2022-10-12,30.2,873,26364.6,0.18,4745.63,31110.23,Paid
+INV0414,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-10-13,43.7,942,41165.4,0.18,7409.77,48575.17,Paid
+INV0415,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-10-14,45.5,917,41723.5,0.18,7510.23,49233.73,Paid
+INV0416,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ053,Commercial Tower Block 53,2022-10-14,38.3,739,28303.7,0.18,5094.67,33398.37,Paid
+INV0417,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ035,Hospital Wing Extension 35,2022-10-14,33.2,949,31506.8,0.18,5671.22,37178.02,Paid
+INV0418,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ050,Hospital Wing Extension 50,2022-10-14,42.1,799,33637.9,0.18,6054.82,39692.72,Paid
+INV0419,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2022-10-16,38.0,918,34884.0,0.18,6279.12,41163.12,Overdue
+INV0420,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ021,Commercial Tower Block 21,2022-10-18,38.5,938,36113.0,0.18,6500.34,42613.34,Paid
+INV0421,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2022-10-19,41.4,871,36059.4,0.18,6490.69,42550.09,Pending
+INV0422,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-10-20,43.2,868,37497.6,0.18,6749.57,44247.17,Paid
+INV0423,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ050,Hospital Wing Extension 50,2022-10-21,20.2,829,16745.8,0.18,3014.24,19760.04,Paid
+INV0424,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2022-10-21,42.3,917,38789.1,0.18,6982.04,45771.14,Pending
+INV0425,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2022-10-23,23.2,903,20949.6,0.18,3770.93,24720.53,Pending
+INV0426,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2022-10-23,25.1,834,20933.4,0.18,3768.01,24701.41,Paid
+INV0427,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ002,Commercial Tower Block 2,2022-10-24,28.9,866,25027.4,0.18,4504.93,29532.33,Paid
+INV0428,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ021,Commercial Tower Block 21,2022-10-25,23.3,937,21832.1,0.18,3929.78,25761.88,Paid
+INV0429,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2022-10-26,37.1,832,30867.2,0.18,5556.1,36423.3,Overdue
+INV0430,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2022-10-27,25.0,981,24525.0,0.18,4414.5,28939.5,Paid
+INV0431,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ053,Commercial Tower Block 53,2022-10-28,36.9,814,30036.6,0.18,5406.59,35443.19,Pending
+INV0432,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ033,Office Park Fitout 33,2022-10-30,38.1,948,36118.8,0.18,6501.38,42620.18,Paid
+INV0433,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2022-10-30,20.0,938,18760.0,0.18,3376.8,22136.8,Paid
+INV0434,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ055,Hospital Wing Extension 55,2022-10-30,45.8,849,38884.2,0.18,6999.16,45883.36,Paid
+INV0435,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2022-10-30,32.8,875,28700.0,0.18,5166.0,33866.0,Paid
+INV0436,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ002,Commercial Tower Block 2,2022-10-31,26.7,901,24056.7,0.18,4330.21,28386.91,Paid
+INV0437,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ021,Commercial Tower Block 21,2022-11-01,47.4,800,37920.0,0.18,6825.6,44745.6,Paid
+INV0438,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2022-11-02,42.3,886,37477.8,0.18,6746.0,44223.8,Paid
+INV0439,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2022-11-03,27.9,979,27314.1,0.18,4916.54,32230.64,Paid
+INV0440,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-11-03,24.0,902,21648.0,0.18,3896.64,25544.64,Paid
+INV0441,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-11-04,31.6,937,29609.2,0.18,5329.66,34938.86,Paid
+INV0442,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ035,Hospital Wing Extension 35,2022-11-04,45.0,1017,45765.0,0.18,8237.7,54002.7,Paid
+INV0443,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2022-11-06,44.8,880,39424.0,0.18,7096.32,46520.32,Pending
+INV0444,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ033,Office Park Fitout 33,2022-11-06,31.4,1024,32153.6,0.18,5787.65,37941.25,Paid
+INV0445,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ002,Commercial Tower Block 2,2022-11-07,32.8,818,26830.4,0.18,4829.47,31659.87,Paid
+INV0446,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ021,Commercial Tower Block 21,2022-11-08,33.0,939,30987.0,0.18,5577.66,36564.66,Paid
+INV0447,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2022-11-09,24.0,930,22320.0,0.18,4017.6,26337.6,Paid
+INV0448,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2022-11-10,27.9,1020,28458.0,0.18,5122.44,33580.44,Paid
+INV0449,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2022-11-10,20.2,951,19210.2,0.18,3457.84,22668.04,Paid
+INV0450,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-11-11,47.0,925,43475.0,0.18,7825.5,51300.5,Pending
+INV0451,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ035,Hospital Wing Extension 35,2022-11-11,25.0,920,23000.0,0.18,4140.0,27140.0,Paid
+INV0452,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ053,Commercial Tower Block 53,2022-11-11,25.0,802,20050.0,0.18,3609.0,23659.0,Paid
+INV0453,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2022-11-11,22.1,1022,22586.2,0.18,4065.52,26651.72,Paid
+INV0454,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ033,Office Park Fitout 33,2022-11-13,43.0,1031,44333.0,0.18,7979.94,52312.94,Paid
+INV0455,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ002,Commercial Tower Block 2,2022-11-14,35.8,825,29535.0,0.18,5316.3,34851.3,Paid
+INV0456,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2022-11-17,48.0,940,45120.0,0.18,8121.6,53241.6,Paid
+INV0457,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-11-17,31.8,887,28206.6,0.18,5077.19,33283.79,Paid
+INV0458,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ035,Hospital Wing Extension 35,2022-11-18,25.0,914,22850.0,0.18,4113.0,26963.0,Paid
+INV0459,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ050,Hospital Wing Extension 50,2022-11-18,39.9,810,32319.0,0.18,5817.42,38136.42,Paid
+INV0460,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-11-18,22.8,973,22184.4,0.18,3993.19,26177.59,Pending
+INV0461,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2022-11-20,25.7,940,24158.0,0.18,4348.44,28506.44,Paid
+INV0462,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2022-11-24,33.8,950,32110.0,0.18,5779.8,37889.8,Paid
+INV0463,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2022-11-24,27.5,914,25135.0,0.18,4524.3,29659.3,Paid
+INV0464,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-11-24,29.1,945,27499.5,0.18,4949.91,32449.41,Paid
+INV0465,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2022-11-25,30.1,1037,31213.7,0.18,5618.47,36832.17,Paid
+INV0466,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-11-25,44.6,967,43128.2,0.18,7763.08,50891.28,Paid
+INV0467,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ050,Hospital Wing Extension 50,2022-11-25,22.5,780,17550.0,0.18,3159.0,20709.0,Paid
+INV0468,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ053,Commercial Tower Block 53,2022-11-25,36.2,739,26751.8,0.18,4815.32,31567.12,Paid
+INV0469,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2022-11-27,28.0,812,22736.0,0.18,4092.48,26828.48,Pending
+INV0470,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2022-11-27,44.7,924,41302.8,0.18,7434.5,48737.3,Paid
+INV0471,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ033,Office Park Fitout 33,2022-11-27,31.3,1034,32364.2,0.18,5825.56,38189.76,Pending
+INV0472,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ051,Office Park Fitout 51,2022-11-28,45.5,767,34898.5,0.18,6281.73,41180.23,Paid
+INV0473,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2022-11-30,42.5,932,39610.0,0.18,7129.8,46739.8,Paid
+INV0474,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2022-12-01,36.1,999,36063.9,0.18,6491.5,42555.4,Paid
+INV0475,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ035,Hospital Wing Extension 35,2022-12-02,42.0,922,38724.0,0.18,6970.32,45694.32,Paid
+INV0476,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2022-12-02,23.1,963,22245.3,0.18,4004.15,26249.45,Paid
+INV0477,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ050,Hospital Wing Extension 50,2022-12-02,45.9,735,33736.5,0.18,6072.57,39809.07,Paid
+INV0478,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2022-12-04,37.0,861,31857.0,0.18,5734.26,37591.26,Paid
+INV0479,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2022-12-04,23.5,894,21009.0,0.18,3781.62,24790.62,Paid
+INV0480,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ051,Office Park Fitout 51,2022-12-05,24.4,747,18226.8,0.18,3280.82,21507.62,Paid
+INV0481,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ011,Commercial Tower Block 11,2022-12-05,30.2,901,27210.2,0.18,4897.84,32108.04,Paid
+INV0482,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2022-12-07,34.4,883,30375.2,0.18,5467.54,35842.74,Pending
+INV0483,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2022-12-08,43.7,945,41296.5,0.18,7433.37,48729.87,Paid
+INV0484,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2022-12-09,38.1,911,34709.1,0.18,6247.64,40956.74,Paid
+INV0485,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2022-12-11,20.4,904,18441.6,0.18,3319.49,21761.09,Paid
+INV0486,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ033,Office Park Fitout 33,2022-12-11,43.3,914,39576.2,0.18,7123.72,46699.92,Paid
+INV0487,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2022-12-11,32.3,898,29005.4,0.18,5220.97,34226.37,Paid
+INV0488,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ055,Hospital Wing Extension 55,2022-12-11,43.7,802,35047.4,0.18,6308.53,41355.93,Paid
+INV0489,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ051,Office Park Fitout 51,2022-12-12,23.3,811,18896.3,0.18,3401.33,22297.63,Pending
+INV0490,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2022-12-14,31.0,876,27156.0,0.18,4888.08,32044.08,Paid
+INV0491,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2022-12-15,40.7,991,40333.7,0.18,7260.07,47593.77,Pending
+INV0492,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2022-12-15,20.3,985,19995.5,0.18,3599.19,23594.69,Paid
+INV0493,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ012,Office Park Fitout 12,2022-12-15,26.0,931,24206.0,0.18,4357.08,28563.08,Paid
+INV0494,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ050,Hospital Wing Extension 50,2022-12-16,29.7,820,24354.0,0.18,4383.72,28737.72,Paid
+INV0495,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ053,Commercial Tower Block 53,2022-12-16,39.4,800,31520.0,0.18,5673.6,37193.6,Paid
+INV0496,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ035,Hospital Wing Extension 35,2022-12-16,21.1,951,20066.1,0.18,3611.9,23678.0,Paid
+INV0497,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ033,Office Park Fitout 33,2022-12-18,45.7,950,43415.0,0.18,7814.7,51229.7,Paid
+INV0498,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2022-12-18,45.6,918,41860.8,0.18,7534.94,49395.74,Pending
+INV0499,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2022-12-18,39.4,894,35223.6,0.18,6340.25,41563.85,Pending
+INV0500,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ011,Commercial Tower Block 11,2022-12-19,46.3,827,38290.1,0.18,6892.22,45182.32,Paid
+INV0501,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2022-12-21,34.3,925,31727.5,0.18,5710.95,37438.45,Paid
+INV0502,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ035,Hospital Wing Extension 35,2022-12-23,45.0,1035,46575.0,0.18,8383.5,54958.5,Paid
+INV0503,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ032,Residential Complex Phase 32,2022-12-23,27.5,995,27362.5,0.18,4925.25,32287.75,Paid
+INV0504,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2022-12-23,20.3,966,19609.8,0.18,3529.76,23139.56,Paid
+INV0505,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ053,Commercial Tower Block 53,2022-12-23,25.9,783,20279.7,0.18,3650.35,23930.05,Paid
+INV0506,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2022-12-25,42.4,908,38499.2,0.18,6929.86,45429.06,Paid
+INV0507,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ033,Office Park Fitout 33,2022-12-25,34.1,931,31747.1,0.18,5714.48,37461.58,Paid
+INV0508,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ051,Office Park Fitout 51,2022-12-26,31.5,843,26554.5,0.18,4779.81,31334.31,Paid
+INV0509,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2022-12-29,26.7,1025,27367.5,0.18,4926.15,32293.65,Overdue
+INV0510,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2022-12-30,35.6,1047,37273.2,0.18,6709.18,43982.38,Paid
+INV0511,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ035,Hospital Wing Extension 35,2022-12-30,37.5,963,36112.5,0.18,6500.25,42612.75,Paid
+INV0512,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ055,Hospital Wing Extension 55,2023-01-01,34.9,832,29036.8,0.18,5226.62,34263.42,Paid
+INV0513,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ033,Office Park Fitout 33,2023-01-01,33.7,1014,34171.8,0.18,6150.92,40322.72,Paid
+INV0514,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ051,Office Park Fitout 51,2023-01-02,37.8,800,30240.0,0.18,5443.2,35683.2,Paid
+INV0515,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2023-01-05,24.0,971,23304.0,0.18,4194.72,27498.72,Paid
+INV0516,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ050,Hospital Wing Extension 50,2023-01-06,30.8,737,22699.6,0.18,4085.93,26785.53,Pending
+INV0517,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2023-01-06,33.0,1050,34650.0,0.18,6237.0,40887.0,Paid
+INV0518,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ033,Office Park Fitout 33,2023-01-08,36.4,989,35999.6,0.18,6479.93,42479.53,Paid
+INV0519,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2023-01-08,30.7,930,28551.0,0.18,5139.18,33690.18,Paid
+INV0520,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ011,Commercial Tower Block 11,2023-01-09,31.4,835,26219.0,0.18,4719.42,30938.42,Paid
+INV0521,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ051,Office Park Fitout 51,2023-01-09,23.7,736,17443.2,0.18,3139.78,20582.98,Paid
+INV0522,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ019,Commercial Tower Block 19,2023-01-11,22.2,913,20268.6,0.18,3648.35,23916.95,Paid
+INV0523,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2023-01-11,28.6,806,23051.6,0.18,4149.29,27200.89,Paid
+INV0524,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-01-13,21.1,946,19960.6,0.18,3592.91,23553.51,Paid
+INV0525,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2023-01-13,47.9,1023,49001.7,0.18,8820.31,57822.01,Paid
+INV0526,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-01-14,20.4,742,15136.8,0.18,2724.62,17861.42,Pending
+INV0527,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ033,Office Park Fitout 33,2023-01-15,27.2,923,25105.6,0.18,4519.01,29624.61,Paid
+INV0528,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2023-01-15,28.3,914,25866.2,0.18,4655.92,30522.12,Paid
+INV0529,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2023-01-15,22.0,906,19932.0,0.18,3587.76,23519.76,Paid
+INV0530,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2023-01-18,38.4,948,36403.2,0.18,6552.58,42955.78,Paid
+INV0531,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ019,Commercial Tower Block 19,2023-01-18,26.0,937,24362.0,0.18,4385.16,28747.16,Paid
+INV0532,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2023-01-19,32.8,921,30208.8,0.18,5437.58,35646.38,Paid
+INV0533,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2023-01-19,34.7,900,31230.0,0.18,5621.4,36851.4,Paid
+INV0534,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ050,Hospital Wing Extension 50,2023-01-20,22.5,827,18607.5,0.18,3349.35,21956.85,Paid
+INV0535,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ035,Hospital Wing Extension 35,2023-01-20,40.4,1034,41773.6,0.18,7519.25,49292.85,Paid
+INV0536,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ033,Office Park Fitout 33,2023-01-22,24.6,1046,25731.6,0.18,4631.69,30363.29,Paid
+INV0537,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2023-01-22,27.5,800,22000.0,0.18,3960.0,25960.0,Paid
+INV0538,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2023-01-22,39.3,889,34937.7,0.18,6288.79,41226.49,Paid
+INV0539,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ051,Office Park Fitout 51,2023-01-23,26.5,736,19504.0,0.18,3510.72,23014.72,Paid
+INV0540,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ011,Commercial Tower Block 11,2023-01-23,23.3,860,20038.0,0.18,3606.84,23644.84,Pending
+INV0541,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2023-01-25,36.3,843,30600.9,0.18,5508.16,36109.06,Paid
+INV0542,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ019,Commercial Tower Block 19,2023-01-25,27.6,827,22825.2,0.18,4108.54,26933.74,Paid
+INV0543,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2023-01-26,42.6,987,42046.2,0.18,7568.32,49614.52,Paid
+INV0544,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2023-01-27,29.8,987,29412.6,0.18,5294.27,34706.87,Paid
+INV0545,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ035,Hospital Wing Extension 35,2023-01-27,47.9,987,47277.3,0.18,8509.91,55787.21,Overdue
+INV0546,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-01-27,42.7,887,37874.9,0.18,6817.48,44692.38,Overdue
+INV0547,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2023-01-29,36.4,925,33670.0,0.18,6060.6,39730.6,Pending
+INV0548,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ055,Hospital Wing Extension 55,2023-01-29,38.7,876,33901.2,0.18,6102.22,40003.42,Pending
+INV0549,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ051,Office Park Fitout 51,2023-01-30,33.3,858,28571.4,0.18,5142.85,33714.25,Pending
+INV0550,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ011,Commercial Tower Block 11,2023-01-30,32.7,938,30672.6,0.18,5521.07,36193.67,Paid
+INV0551,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ019,Commercial Tower Block 19,2023-02-01,26.8,935,25058.0,0.18,4510.44,29568.44,Paid
+INV0552,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2023-02-01,41.7,897,37404.9,0.18,6732.88,44137.78,Paid
+INV0553,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2023-02-02,32.2,933,30042.6,0.18,5407.67,35450.27,Paid
+INV0554,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2023-02-02,43.6,982,42815.2,0.18,7706.74,50521.94,Paid
+INV0555,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2023-02-03,33.5,1021,34203.5,0.18,6156.63,40360.13,Paid
+INV0556,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ050,Hospital Wing Extension 50,2023-02-03,31.9,809,25807.1,0.18,4645.28,30452.38,Pending
+INV0557,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-02-04,23.2,786,18235.2,0.18,3282.34,21517.54,Paid
+INV0558,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2023-02-05,46.5,819,38083.5,0.18,6855.03,44938.53,Paid
+INV0559,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2023-02-05,33.6,885,29736.0,0.18,5352.48,35088.48,Paid
+INV0560,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ024,Commercial Tower Block 24,2023-02-05,45.2,1044,47188.8,0.18,8493.98,55682.78,Paid
+INV0561,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ033,Office Park Fitout 33,2023-02-05,31.5,905,28507.5,0.18,5131.35,33638.85,Pending
+INV0562,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ019,Commercial Tower Block 19,2023-02-08,22.8,884,20155.2,0.18,3627.94,23783.14,Paid
+INV0563,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2023-02-09,39.7,936,37159.2,0.18,6688.66,43847.86,Paid
+INV0564,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ050,Hospital Wing Extension 50,2023-02-10,35.2,782,27526.4,0.18,4954.75,32481.15,Paid
+INV0565,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ025,Hospital Wing Extension 25,2023-02-10,32.7,917,29985.9,0.18,5397.46,35383.36,Paid
+INV0566,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-02-10,21.1,912,19243.2,0.18,3463.78,22706.98,Overdue
+INV0567,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-02-11,29.4,832,24460.8,0.18,4402.94,28863.74,Paid
+INV0568,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ024,Commercial Tower Block 24,2023-02-12,43.8,904,39595.2,0.18,7127.14,46722.34,Overdue
+INV0569,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ015,Residential Complex Phase 15,2023-02-12,34.4,840,28896.0,0.18,5201.28,34097.28,Overdue
+INV0570,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2023-02-12,32.7,882,28841.4,0.18,5191.45,34032.85,Pending
+INV0571,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ055,Hospital Wing Extension 55,2023-02-12,29.1,754,21941.4,0.18,3949.45,25890.85,Pending
+INV0572,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2023-02-15,31.7,905,28688.5,0.18,5163.93,33852.43,Paid
+INV0573,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ017,School Renovation 17,2023-02-15,41.6,867,36067.2,0.18,6492.1,42559.3,Paid
+INV0574,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2023-02-16,44.1,918,40483.8,0.18,7287.08,47770.88,Paid
+INV0575,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-02-17,37.1,893,33130.3,0.18,5963.45,39093.75,Paid
+INV0576,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-02-18,36.1,765,27616.5,0.18,4970.97,32587.47,Paid
+INV0577,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ033,Office Park Fitout 33,2023-02-19,36.8,902,33193.6,0.18,5974.85,39168.45,Paid
+INV0578,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ024,Commercial Tower Block 24,2023-02-19,41.1,1001,41141.1,0.18,7405.4,48546.5,Pending
+INV0579,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ011,Commercial Tower Block 11,2023-02-20,32.4,860,27864.0,0.18,5015.52,32879.52,Pending
+INV0580,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ017,School Renovation 17,2023-02-22,31.7,807,25581.9,0.18,4604.74,30186.64,Paid
+INV0581,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ019,Commercial Tower Block 19,2023-02-22,20.1,940,18894.0,0.18,3400.92,22294.92,Overdue
+INV0582,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2023-02-23,23.8,1049,24966.2,0.18,4493.92,29460.12,Paid
+INV0583,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ050,Hospital Wing Extension 50,2023-02-24,39.7,864,34300.8,0.18,6174.14,40474.94,Pending
+INV0584,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-02-24,31.4,886,27820.4,0.18,5007.67,32828.07,Paid
+INV0585,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-02-25,26.0,741,19266.0,0.18,3467.88,22733.88,Paid
+INV0586,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ024,Commercial Tower Block 24,2023-02-26,35.8,1045,37411.0,0.18,6733.98,44144.98,Pending
+INV0587,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ046,School Renovation 46,2023-02-28,35.1,972,34117.2,0.18,6141.1,40258.3,Paid
+INV0588,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ019,Commercial Tower Block 19,2023-03-01,38.3,921,35274.3,0.18,6349.37,41623.67,Paid
+INV0589,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-03-04,23.4,766,17924.4,0.18,3226.39,21150.79,Paid
+INV0590,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ055,Hospital Wing Extension 55,2023-03-05,21.7,785,17034.5,0.18,3066.21,20100.71,Pending
+INV0591,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ024,Commercial Tower Block 24,2023-03-05,45.1,984,44378.4,0.18,7988.11,52366.51,Paid
+INV0592,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2023-03-05,30.8,838,25810.4,0.18,4645.87,30456.27,Paid
+INV0593,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ033,Office Park Fitout 33,2023-03-05,29.8,964,28727.2,0.18,5170.9,33898.1,Paid
+INV0594,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ011,Commercial Tower Block 11,2023-03-06,35.2,891,31363.2,0.18,5645.38,37008.58,Paid
+INV0595,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ046,School Renovation 46,2023-03-07,33.6,1014,34070.4,0.18,6132.67,40203.07,Pending
+INV0596,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ019,Commercial Tower Block 19,2023-03-08,47.0,882,41454.0,0.18,7461.72,48915.72,Paid
+INV0597,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2023-03-09,38.2,944,36060.8,0.18,6490.94,42551.74,Paid
+INV0598,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2023-03-09,28.8,930,26784.0,0.18,4821.12,31605.12,Paid
+INV0599,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-03-10,29.4,884,25989.6,0.18,4678.13,30667.73,Paid
+INV0600,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-03-11,30.4,772,23468.8,0.18,4224.38,27693.18,Paid
+INV0601,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ055,Hospital Wing Extension 55,2023-03-12,45.3,730,33069.0,0.18,5952.42,39021.42,Paid
+INV0602,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ011,Commercial Tower Block 11,2023-03-13,47.1,916,43143.6,0.18,7765.85,50909.45,Paid
+INV0603,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ017,School Renovation 17,2023-03-15,24.4,906,22106.4,0.18,3979.15,26085.55,Paid
+INV0604,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2023-03-15,24.8,936,23212.8,0.18,4178.3,27391.1,Paid
+INV0605,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-03-17,28.0,838,23464.0,0.18,4223.52,27687.52,Paid
+INV0606,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2023-03-19,36.5,825,30112.5,0.18,5420.25,35532.75,Pending
+INV0607,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ055,Hospital Wing Extension 55,2023-03-19,32.7,804,26290.8,0.18,4732.34,31023.14,Paid
+INV0608,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ011,Commercial Tower Block 11,2023-03-20,37.9,805,30509.5,0.18,5491.71,36001.21,Paid
+INV0609,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ046,School Renovation 46,2023-03-21,46.0,1007,46322.0,0.18,8337.96,54659.96,Paid
+INV0610,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ017,School Renovation 17,2023-03-22,37.0,880,32560.0,0.18,5860.8,38420.8,Pending
+INV0611,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-03-24,24.0,889,21336.0,0.18,3840.48,25176.48,Paid
+INV0612,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ071,School Renovation 71,2023-03-25,33.0,776,25608.0,0.18,4609.44,30217.44,Pending
+INV0613,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ055,Hospital Wing Extension 55,2023-03-26,25.5,811,20680.5,0.18,3722.49,24402.99,Paid
+INV0614,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ009,Residential Complex Phase 9,2023-03-26,34.7,916,31785.2,0.18,5721.34,37506.54,Paid
+INV0615,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ046,School Renovation 46,2023-03-28,43.8,918,40208.4,0.18,7237.51,47445.91,Paid
+INV0616,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2023-03-29,26.9,942,25339.8,0.18,4561.16,29900.96,Paid
+INV0617,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ070,Hospital Wing Extension 70,2023-03-29,26.4,739,19509.6,0.18,3511.73,23021.33,Paid
+INV0618,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ017,School Renovation 17,2023-03-29,47.7,888,42357.6,0.18,7624.37,49981.97,Overdue
+INV0619,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ029,Hospital Wing Extension 29,2023-03-30,21.1,983,20741.3,0.18,3733.43,24474.73,Paid
+INV0620,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-03-31,38.5,833,32070.5,0.18,5772.69,37843.19,Paid
+INV0621,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ055,Hospital Wing Extension 55,2023-04-02,39.0,841,32799.0,0.18,5903.82,38702.82,Paid
+INV0622,FL001,Arjun Sharma,Plumber,Alpine Infrastructure Ltd,PRJ011,Commercial Tower Block 11,2023-04-03,35.5,950,33725.0,0.18,6070.5,39795.5,Paid
+INV0623,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ046,School Renovation 46,2023-04-04,28.8,974,28051.2,0.18,5049.22,33100.42,Paid
+INV0624,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ070,Hospital Wing Extension 70,2023-04-05,33.1,759,25122.9,0.18,4522.12,29645.02,Overdue
+INV0625,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2023-04-05,47.5,873,41467.5,0.18,7464.15,48931.65,Paid
+INV0626,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ019,Commercial Tower Block 19,2023-04-05,46.1,809,37294.9,0.18,6713.08,44007.98,Overdue
+INV0627,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ017,School Renovation 17,2023-04-05,30.4,943,28667.2,0.18,5160.1,33827.3,Paid
+INV0628,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-04-08,36.6,802,29353.2,0.18,5283.58,34636.78,Paid
+INV0629,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ071,School Renovation 71,2023-04-08,39.7,810,32157.0,0.18,5788.26,37945.26,Paid
+INV0630,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ024,Commercial Tower Block 24,2023-04-09,37.8,1015,38367.0,0.18,6906.06,45273.06,Paid
+INV0631,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2023-04-13,45.8,956,43784.8,0.18,7881.26,51666.06,Paid
+INV0632,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ071,School Renovation 71,2023-04-15,38.8,797,30923.6,0.18,5566.25,36489.85,Paid
+INV0633,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ055,Hospital Wing Extension 55,2023-04-16,31.3,762,23850.6,0.18,4293.11,28143.71,Pending
+INV0634,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ041,Commercial Tower Block 41,2023-04-19,47.8,1018,48660.4,0.18,8758.87,57419.27,Paid
+INV0635,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ018,Hospital Wing Extension 18,2023-04-19,42.3,870,36801.0,0.18,6624.18,43425.18,Paid
+INV0636,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-04-21,34.2,804,27496.8,0.18,4949.42,32446.22,Paid
+INV0637,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ071,School Renovation 71,2023-04-22,42.7,784,33476.8,0.18,6025.82,39502.62,Paid
+INV0638,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-04-22,34.6,835,28891.0,0.18,5200.38,34091.38,Paid
+INV0639,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ070,Hospital Wing Extension 70,2023-04-26,23.5,753,17695.5,0.18,3185.19,20880.69,Paid
+INV0640,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ019,Commercial Tower Block 19,2023-04-26,23.0,885,20355.0,0.18,3663.9,24018.9,Paid
+INV0641,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-04-28,26.0,924,24024.0,0.18,4324.32,28348.32,Paid
+INV0642,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ024,Commercial Tower Block 24,2023-04-30,22.3,939,20939.7,0.18,3769.15,24708.85,Paid
+INV0643,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ055,Hospital Wing Extension 55,2023-04-30,47.1,730,34383.0,0.18,6188.94,40571.94,Paid
+INV0644,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ070,Hospital Wing Extension 70,2023-05-03,43.4,860,37324.0,0.18,6718.32,44042.32,Pending
+INV0645,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ017,School Renovation 17,2023-05-03,24.5,883,21633.5,0.18,3894.03,25527.53,Pending
+INV0646,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ019,Commercial Tower Block 19,2023-05-03,35.2,926,32595.2,0.18,5867.14,38462.34,Pending
+INV0647,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2023-05-04,24.7,922,22773.4,0.18,4099.21,26872.61,Pending
+INV0648,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-05-06,22.5,807,18157.5,0.18,3268.35,21425.85,Paid
+INV0649,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ055,Hospital Wing Extension 55,2023-05-07,30.1,802,24140.2,0.18,4345.24,28485.44,Pending
+INV0650,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ024,Commercial Tower Block 24,2023-05-07,24.3,999,24275.7,0.18,4369.63,28645.33,Paid
+INV0651,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ046,School Renovation 46,2023-05-09,22.7,1021,23176.7,0.18,4171.81,27348.51,Paid
+INV0652,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ019,Commercial Tower Block 19,2023-05-10,34.1,869,29632.9,0.18,5333.92,34966.82,Paid
+INV0653,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ071,School Renovation 71,2023-05-13,20.4,852,17380.8,0.18,3128.54,20509.34,Paid
+INV0654,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-05-15,29.6,1041,30813.6,0.18,5546.45,36360.05,Pending
+INV0655,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ041,Commercial Tower Block 41,2023-05-17,28.0,917,25676.0,0.18,4621.68,30297.68,Pending
+INV0656,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2023-05-17,33.7,796,26825.2,0.18,4828.54,31653.74,Paid
+INV0657,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2023-05-18,27.0,917,24759.0,0.18,4456.62,29215.62,Paid
+INV0658,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-05-19,43.4,934,40535.6,0.18,7296.41,47832.01,Paid
+INV0659,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-05-20,23.3,865,20154.5,0.18,3627.81,23782.31,Overdue
+INV0660,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-05-22,29.9,1046,31275.4,0.18,5629.57,36904.97,Paid
+INV0661,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ005,Residential Complex Phase 5,2023-05-22,44.8,908,40678.4,0.18,7322.11,48000.51,Paid
+INV0662,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ041,Commercial Tower Block 41,2023-05-24,32.6,978,31882.8,0.18,5738.9,37621.7,Paid
+INV0663,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2023-05-24,35.1,734,25763.4,0.18,4637.41,30400.81,Overdue
+INV0664,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2023-05-25,40.2,912,36662.4,0.18,6599.23,43261.63,Paid
+INV0665,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-05-26,41.5,833,34569.5,0.18,6222.51,40792.01,Paid
+INV0666,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-05-27,44.2,868,38365.6,0.18,6905.81,45271.41,Paid
+INV0667,FL002,Ravi Mehta,Electrician,Himalaya Constructions,PRJ024,Commercial Tower Block 24,2023-05-28,30.1,969,29166.9,0.18,5250.04,34416.94,Paid
+INV0668,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-05-28,39.7,994,39461.8,0.18,7103.12,46564.92,Paid
+INV0669,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ005,Residential Complex Phase 5,2023-05-29,39.5,918,36261.0,0.18,6526.98,42787.98,Paid
+INV0670,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ070,Hospital Wing Extension 70,2023-05-31,20.7,761,15752.7,0.18,2835.49,18588.19,Paid
+INV0671,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ041,Commercial Tower Block 41,2023-05-31,35.9,980,35182.0,0.18,6332.76,41514.76,Overdue
+INV0672,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-06-02,25.1,842,21134.2,0.18,3804.16,24938.36,Paid
+INV0673,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-06-04,36.9,949,35018.1,0.18,6303.26,41321.36,Paid
+INV0674,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ005,Residential Complex Phase 5,2023-06-05,43.8,916,40120.8,0.18,7221.74,47342.54,Paid
+INV0675,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ046,School Renovation 46,2023-06-06,28.0,932,26096.0,0.18,4697.28,30793.28,Paid
+INV0676,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2023-06-07,45.6,828,37756.8,0.18,6796.22,44553.02,Paid
+INV0677,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ070,Hospital Wing Extension 70,2023-06-07,46.6,812,37839.2,0.18,6811.06,44650.26,Paid
+INV0678,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ041,Commercial Tower Block 41,2023-06-07,28.8,956,27532.8,0.18,4955.9,32488.7,Paid
+INV0679,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2023-06-08,35.3,925,32652.5,0.18,5877.45,38529.95,Pending
+INV0680,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-06-12,27.0,991,26757.0,0.18,4816.26,31573.26,Paid
+INV0681,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ005,Residential Complex Phase 5,2023-06-12,34.9,943,32910.7,0.18,5923.93,38834.63,Paid
+INV0682,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ019,Commercial Tower Block 19,2023-06-14,45.1,909,40995.9,0.18,7379.26,48375.16,Paid
+INV0683,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ031,Residential Complex Phase 31,2023-06-15,36.2,957,34643.4,0.18,6235.81,40879.21,Paid
+INV0684,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-06-16,40.1,913,36611.3,0.18,6590.03,43201.33,Paid
+INV0685,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-06-17,45.8,743,34029.4,0.18,6125.29,40154.69,Paid
+INV0686,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-06-18,23.3,910,21203.0,0.18,3816.54,25019.54,Paid
+INV0687,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ005,Residential Complex Phase 5,2023-06-19,45.0,929,41805.0,0.18,7524.9,49329.9,Paid
+INV0688,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ046,School Renovation 46,2023-06-20,33.3,1038,34565.4,0.18,6221.77,40787.17,Pending
+INV0689,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2023-06-21,44.1,807,35588.7,0.18,6405.97,41994.67,Pending
+INV0690,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ041,Commercial Tower Block 41,2023-06-21,44.6,1018,45402.8,0.18,8172.5,53575.3,Paid
+INV0691,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ052,Highway Rest Stop 52,2023-06-24,44.9,839,37671.1,0.18,6780.8,44451.9,Paid
+INV0692,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-06-26,38.9,1026,39911.4,0.18,7184.05,47095.45,Paid
+INV0693,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ046,School Renovation 46,2023-06-27,23.8,1038,24704.4,0.18,4446.79,29151.19,Paid
+INV0694,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ019,Commercial Tower Block 19,2023-06-28,25.2,835,21042.0,0.18,3787.56,24829.56,Paid
+INV0695,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ070,Hospital Wing Extension 70,2023-06-28,38.4,814,31257.6,0.18,5626.37,36883.97,Overdue
+INV0696,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-07-01,32.7,756,24721.2,0.18,4449.82,29171.02,Paid
+INV0697,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-07-03,35.2,910,32032.0,0.18,5765.76,37797.76,Pending
+INV0698,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ005,Residential Complex Phase 5,2023-07-03,27.3,863,23559.9,0.18,4240.78,27800.68,Pending
+INV0699,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ046,School Renovation 46,2023-07-04,37.7,1044,39358.8,0.18,7084.58,46443.38,Paid
+INV0700,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ019,Commercial Tower Block 19,2023-07-05,20.2,898,18139.6,0.18,3265.13,21404.73,Paid
+INV0701,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ041,Commercial Tower Block 41,2023-07-05,43.6,935,40766.0,0.18,7337.88,48103.88,Pending
+INV0702,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-07-07,39.0,946,36894.0,0.18,6640.92,43534.92,Overdue
+INV0703,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-07-08,24.9,737,18351.3,0.18,3303.23,21654.53,Paid
+INV0704,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-07-09,46.2,910,42042.0,0.18,7567.56,49609.56,Paid
+INV0705,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ005,Residential Complex Phase 5,2023-07-10,41.8,924,38623.2,0.18,6952.18,45575.38,Paid
+INV0706,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ041,Commercial Tower Block 41,2023-07-12,40.5,919,37219.5,0.18,6699.51,43919.01,Paid
+INV0707,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2023-07-12,36.0,851,30636.0,0.18,5514.48,36150.48,Paid
+INV0708,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ019,Commercial Tower Block 19,2023-07-12,46.7,877,40955.9,0.18,7372.06,48327.96,Paid
+INV0709,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ070,Hospital Wing Extension 70,2023-07-12,45.4,875,39725.0,0.18,7150.5,46875.5,Paid
+INV0710,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ072,Commercial Tower Block 72,2023-07-14,43.2,830,35856.0,0.18,6454.08,42310.08,Paid
+INV0711,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-07-17,47.6,1030,49028.0,0.18,8825.04,57853.04,Paid
+INV0712,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ005,Residential Complex Phase 5,2023-07-17,22.2,873,19380.6,0.18,3488.51,22869.11,Paid
+INV0713,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ046,School Renovation 46,2023-07-18,22.5,978,22005.0,0.18,3960.9,25965.9,Paid
+INV0714,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2023-07-18,46.9,830,38927.0,0.18,7006.86,45933.86,Paid
+INV0715,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ019,Commercial Tower Block 19,2023-07-19,27.3,892,24351.6,0.18,4383.29,28734.89,Paid
+INV0716,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2023-07-19,21.6,797,17215.2,0.18,3098.74,20313.94,Paid
+INV0717,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ041,Commercial Tower Block 41,2023-07-19,43.8,907,39726.6,0.18,7150.79,46877.39,Pending
+INV0718,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ052,Highway Rest Stop 52,2023-07-22,42.0,863,36246.0,0.18,6524.28,42770.28,Paid
+INV0719,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-07-23,30.0,981,29430.0,0.18,5297.4,34727.4,Paid
+INV0720,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ005,Residential Complex Phase 5,2023-07-24,45.0,820,36900.0,0.18,6642.0,43542.0,Paid
+INV0721,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-07-24,36.1,913,32959.3,0.18,5932.67,38891.97,Paid
+INV0722,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2023-07-25,45.6,852,38851.2,0.18,6993.22,45844.42,Paid
+INV0723,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-07-28,27.0,923,24921.0,0.18,4485.78,29406.78,Pending
+INV0724,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-07-29,39.0,813,31707.0,0.18,5707.26,37414.26,Paid
+INV0725,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ052,Highway Rest Stop 52,2023-07-29,44.6,792,35323.2,0.18,6358.18,41681.38,Paid
+INV0726,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ037,Office Park Fitout 37,2023-07-29,21.3,935,19915.5,0.18,3584.79,23500.29,Paid
+INV0727,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ016,Residential Complex Phase 16,2023-07-30,30.3,898,27209.4,0.18,4897.69,32107.09,Pending
+INV0728,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-07-30,34.6,1029,35603.4,0.18,6408.61,42012.01,Paid
+INV0729,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ005,Residential Complex Phase 5,2023-07-31,39.4,854,33647.6,0.18,6056.57,39704.17,Paid
+INV0730,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ046,School Renovation 46,2023-08-01,23.8,973,23157.4,0.18,4168.33,27325.73,Paid
+INV0731,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2023-08-01,29.0,872,25288.0,0.18,4551.84,29839.84,Paid
+INV0732,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2023-08-02,21.7,741,16079.7,0.18,2894.35,18974.05,Paid
+INV0733,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ072,Commercial Tower Block 72,2023-08-04,36.7,871,31965.7,0.18,5753.83,37719.53,Overdue
+INV0734,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-08-04,22.9,932,21342.8,0.18,3841.7,25184.5,Pending
+INV0735,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ037,Office Park Fitout 37,2023-08-05,30.0,1012,30360.0,0.18,5464.8,35824.8,Overdue
+INV0736,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-08-06,31.3,989,30955.7,0.18,5572.03,36527.73,Paid
+INV0737,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-08-07,39.2,944,37004.8,0.18,6660.86,43665.66,Paid
+INV0738,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2023-08-08,30.1,866,26066.6,0.18,4691.99,30758.59,Paid
+INV0739,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2023-08-09,42.7,879,37533.3,0.18,6755.99,44289.29,Paid
+INV0740,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ070,Hospital Wing Extension 70,2023-08-09,30.7,832,25542.4,0.18,4597.63,30140.03,Paid
+INV0741,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ037,Office Park Fitout 37,2023-08-12,40.5,995,40297.5,0.18,7253.55,47551.05,Pending
+INV0742,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-08-12,26.6,835,22211.0,0.18,3997.98,26208.98,Pending
+INV0743,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-08-13,29.3,992,29065.6,0.18,5231.81,34297.41,Paid
+INV0744,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ016,Residential Complex Phase 16,2023-08-13,32.6,894,29144.4,0.18,5245.99,34390.39,Paid
+INV0745,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2023-08-15,33.0,920,30360.0,0.18,5464.8,35824.8,Paid
+INV0746,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2023-08-16,29.6,754,22318.4,0.18,4017.31,26335.71,Paid
+INV0747,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-08-18,43.3,823,35635.9,0.18,6414.46,42050.36,Pending
+INV0748,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-08-19,26.2,850,22270.0,0.18,4008.6,26278.6,Paid
+INV0749,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ037,Office Park Fitout 37,2023-08-19,31.2,1016,31699.2,0.18,5705.86,37405.06,Paid
+INV0750,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-08-20,37.3,1021,38083.3,0.18,6854.99,44938.29,Overdue
+INV0751,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2023-08-22,25.7,880,22616.0,0.18,4070.88,26686.88,Paid
+INV0752,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2023-08-23,31.5,744,23436.0,0.18,4218.48,27654.48,Paid
+INV0753,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ070,Hospital Wing Extension 70,2023-08-23,24.6,833,20491.8,0.18,3688.52,24180.32,Paid
+INV0754,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ047,Office Park Fitout 47,2023-08-24,46.5,1022,47523.0,0.18,8554.14,56077.14,Paid
+INV0755,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ052,Highway Rest Stop 52,2023-08-26,37.2,743,27639.6,0.18,4975.13,32614.73,Paid
+INV0756,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ037,Office Park Fitout 37,2023-08-26,43.8,1007,44106.6,0.18,7939.19,52045.79,Paid
+INV0757,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ016,Residential Complex Phase 16,2023-08-27,27.8,829,23046.2,0.18,4148.32,27194.52,Paid
+INV0758,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-08-28,36.3,983,35682.9,0.18,6422.92,42105.82,Paid
+INV0759,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2023-08-29,26.2,837,21929.4,0.18,3947.29,25876.69,Paid
+INV0760,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ047,Office Park Fitout 47,2023-08-31,42.3,959,40565.7,0.18,7301.83,47867.53,Paid
+INV0761,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ065,School Renovation 65,2023-09-01,44.3,851,37699.3,0.18,6785.87,44485.17,Overdue
+INV0762,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-09-01,31.1,895,27834.5,0.18,5010.21,32844.71,Paid
+INV0763,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ052,Highway Rest Stop 52,2023-09-02,33.0,845,27885.0,0.18,5019.3,32904.3,Paid
+INV0764,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-09-02,26.1,846,22080.6,0.18,3974.51,26055.11,Paid
+INV0765,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ037,Office Park Fitout 37,2023-09-02,23.2,915,21228.0,0.18,3821.04,25049.04,Overdue
+INV0766,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ016,Residential Complex Phase 16,2023-09-03,34.5,943,32533.5,0.18,5856.03,38389.53,Paid
+INV0767,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-09-04,25.2,967,24368.4,0.18,4386.31,28754.71,Paid
+INV0768,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ072,Commercial Tower Block 72,2023-09-08,35.5,798,28329.0,0.18,5099.22,33428.22,Pending
+INV0769,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ065,School Renovation 65,2023-09-08,30.4,877,26660.8,0.18,4798.94,31459.74,Paid
+INV0770,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-09-08,30.5,807,24613.5,0.18,4430.43,29043.93,Paid
+INV0771,FL003,Suresh Rawat,Carpenter,Himalaya Constructions,PRJ052,Highway Rest Stop 52,2023-09-09,25.0,879,21975.0,0.18,3955.5,25930.5,Pending
+INV0772,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-09-09,32.8,779,25551.2,0.18,4599.22,30150.42,Paid
+INV0773,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-09-10,29.0,929,26941.0,0.18,4849.38,31790.38,Paid
+INV0774,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2023-09-13,29.5,735,21682.5,0.18,3902.85,25585.35,Paid
+INV0775,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ070,Hospital Wing Extension 70,2023-09-13,30.1,754,22695.4,0.18,4085.17,26780.57,Pending
+INV0776,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ047,Office Park Fitout 47,2023-09-14,40.0,999,39960.0,0.18,7192.8,47152.8,Pending
+INV0777,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ072,Commercial Tower Block 72,2023-09-15,33.3,856,28504.8,0.18,5130.86,33635.66,Paid
+INV0778,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-09-16,25.7,762,19583.4,0.18,3525.01,23108.41,Paid
+INV0779,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ016,Residential Complex Phase 16,2023-09-17,45.7,925,42272.5,0.18,7609.05,49881.55,Paid
+INV0780,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-09-17,27.9,1032,28792.8,0.18,5182.7,33975.5,Pending
+INV0781,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-09-18,31.7,995,31541.5,0.18,5677.47,37218.97,Paid
+INV0782,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ070,Hospital Wing Extension 70,2023-09-20,33.7,829,27937.3,0.18,5028.71,32966.01,Paid
+INV0783,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ047,Office Park Fitout 47,2023-09-21,22.2,961,21334.2,0.18,3840.16,25174.36,Paid
+INV0784,FL001,Arjun Sharma,Plumber,Uttarakhand Projects Corp,PRJ014,Office Park Fitout 14,2023-09-22,29.4,837,24607.8,0.18,4429.4,29037.2,Paid
+INV0785,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ065,School Renovation 65,2023-09-22,23.8,771,18349.8,0.18,3302.96,21652.76,Paid
+INV0786,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ060,Office Park Fitout 60,2023-09-23,27.9,758,21148.2,0.18,3806.68,24954.88,Pending
+INV0787,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2023-09-23,46.8,757,35427.6,0.18,6376.97,41804.57,Paid
+INV0788,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ016,Residential Complex Phase 16,2023-09-24,22.1,844,18652.4,0.18,3357.43,22009.83,Pending
+INV0789,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-09-25,32.6,1046,34099.6,0.18,6137.93,40237.53,Paid
+INV0790,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2023-09-27,31.8,861,27379.8,0.18,4928.36,32308.16,Pending
+INV0791,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ070,Hospital Wing Extension 70,2023-09-27,31.8,838,26648.4,0.18,4796.71,31445.11,Pending
+INV0792,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ059,Residential Complex Phase 59,2023-09-28,25.3,829,20973.7,0.18,3775.27,24748.97,Pending
+INV0793,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ047,Office Park Fitout 47,2023-09-28,37.2,969,36046.8,0.18,6488.42,42535.22,Paid
+INV0794,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ037,Office Park Fitout 37,2023-09-30,44.9,1012,45438.8,0.18,8178.98,53617.78,Paid
+INV0795,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-10-01,38.2,982,37512.4,0.18,6752.23,44264.63,Paid
+INV0796,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-10-02,26.4,925,24420.0,0.18,4395.6,28815.6,Paid
+INV0797,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2023-10-03,29.9,835,24966.5,0.18,4493.97,29460.47,Paid
+INV0798,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ059,Residential Complex Phase 59,2023-10-05,30.1,751,22605.1,0.18,4068.92,26674.02,Pending
+INV0799,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ072,Commercial Tower Block 72,2023-10-06,36.5,816,29784.0,0.18,5361.12,35145.12,Pending
+INV0800,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ037,Office Park Fitout 37,2023-10-07,28.8,1034,29779.2,0.18,5360.26,35139.46,Paid
+INV0801,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-10-08,24.7,1037,25613.9,0.18,4610.5,30224.4,Paid
+INV0802,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ016,Residential Complex Phase 16,2023-10-08,35.4,874,30939.6,0.18,5569.13,36508.73,Pending
+INV0803,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-10-09,35.5,997,35393.5,0.18,6370.83,41764.33,Paid
+INV0804,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2023-10-10,45.7,938,42866.6,0.18,7715.99,50582.59,Overdue
+INV0805,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2023-10-11,36.0,812,29232.0,0.18,5261.76,34493.76,Paid
+INV0806,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ059,Residential Complex Phase 59,2023-10-12,25.3,739,18696.7,0.18,3365.41,22062.11,Paid
+INV0807,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2023-10-14,28.2,868,24477.6,0.18,4405.97,28883.57,Pending
+INV0808,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-10-15,25.9,954,24708.6,0.18,4447.55,29156.15,Pending
+INV0809,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-10-16,40.7,1021,41554.7,0.18,7479.85,49034.55,Pending
+INV0810,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2023-10-17,34.7,819,28419.3,0.18,5115.47,33534.77,Pending
+INV0811,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2023-10-18,22.8,782,17829.6,0.18,3209.33,21038.93,Paid
+INV0812,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ047,Office Park Fitout 47,2023-10-19,23.1,1016,23469.6,0.18,4224.53,27694.13,Paid
+INV0813,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ059,Residential Complex Phase 59,2023-10-19,36.6,855,31293.0,0.18,5632.74,36925.74,Paid
+INV0814,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ036,Hospital Wing Extension 36,2023-10-20,41.0,942,38622.0,0.18,6951.96,45573.96,Pending
+INV0815,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2023-10-21,31.8,735,23373.0,0.18,4207.14,27580.14,Paid
+INV0816,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-10-22,22.9,1037,23747.3,0.18,4274.51,28021.81,Pending
+INV0817,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ016,Residential Complex Phase 16,2023-10-22,23.4,851,19913.4,0.18,3584.41,23497.81,Paid
+INV0818,FL003,Suresh Rawat,Carpenter,Ridgeline Developers,PRJ070,Hospital Wing Extension 70,2023-10-25,28.1,841,23632.1,0.18,4253.78,27885.88,Paid
+INV0819,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ059,Residential Complex Phase 59,2023-10-26,38.0,857,32566.0,0.18,5861.88,38427.88,Paid
+INV0820,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ036,Hospital Wing Extension 36,2023-10-27,31.3,958,29985.4,0.18,5397.37,35382.77,Paid
+INV0821,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ037,Office Park Fitout 37,2023-10-28,29.7,998,29640.6,0.18,5335.31,34975.91,Paid
+INV0822,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-10-29,40.8,1011,41248.8,0.18,7424.78,48673.58,Paid
+INV0823,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2023-11-01,47.1,781,36785.1,0.18,6621.32,43406.42,Paid
+INV0824,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ047,Office Park Fitout 47,2023-11-02,47.2,905,42716.0,0.18,7688.88,50404.88,Paid
+INV0825,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ059,Residential Complex Phase 59,2023-11-02,32.6,734,23928.4,0.18,4307.11,28235.51,Paid
+INV0826,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ065,School Renovation 65,2023-11-03,43.1,733,31592.3,0.18,5686.61,37278.91,Paid
+INV0827,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ037,Office Park Fitout 37,2023-11-04,45.0,913,41085.0,0.18,7395.3,48480.3,Paid
+INV0828,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2023-11-04,26.5,863,22869.5,0.18,4116.51,26986.01,Paid
+INV0829,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-11-05,40.9,939,38405.1,0.18,6912.92,45318.02,Paid
+INV0830,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ016,Residential Complex Phase 16,2023-11-05,42.5,941,39992.5,0.18,7198.65,47191.15,Paid
+INV0831,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-11-06,31.2,941,29359.2,0.18,5284.66,34643.86,Paid
+INV0832,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2023-11-07,30.4,923,28059.2,0.18,5050.66,33109.86,Paid
+INV0833,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2023-11-08,42.0,867,36414.0,0.18,6554.52,42968.52,Paid
+INV0834,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ036,Hospital Wing Extension 36,2023-11-10,30.3,909,27542.7,0.18,4957.69,32500.39,Paid
+INV0835,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ065,School Renovation 65,2023-11-10,41.8,835,34903.0,0.18,6282.54,41185.54,Paid
+INV0836,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ016,Residential Complex Phase 16,2023-11-12,21.8,901,19641.8,0.18,3535.52,23177.32,Overdue
+INV0837,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-11-13,33.3,924,30769.2,0.18,5538.46,36307.66,Paid
+INV0838,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2023-11-13,37.6,752,28275.2,0.18,5089.54,33364.74,Paid
+INV0839,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ036,Hospital Wing Extension 36,2023-11-17,41.6,912,37939.2,0.18,6829.06,44768.26,Paid
+INV0840,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2023-11-18,34.8,870,30276.0,0.18,5449.68,35725.68,Paid
+INV0841,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2023-11-20,46.1,803,37018.3,0.18,6663.29,43681.59,Paid
+INV0842,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2023-11-21,31.5,804,25326.0,0.18,4558.68,29884.68,Paid
+INV0843,FL003,Suresh Rawat,Carpenter,Alpine Infrastructure Ltd,PRJ059,Residential Complex Phase 59,2023-11-23,34.6,867,29998.2,0.18,5399.68,35397.88,Paid
+INV0844,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ047,Office Park Fitout 47,2023-11-23,33.8,987,33360.6,0.18,6004.91,39365.51,Paid
+INV0845,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ065,School Renovation 65,2023-11-24,42.3,873,36927.9,0.18,6647.02,43574.92,Paid
+INV0846,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-11-26,31.4,1015,31871.0,0.18,5736.78,37607.78,Paid
+INV0847,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-11-27,29.6,1005,29748.0,0.18,5354.64,35102.64,Paid
+INV0848,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2023-11-27,27.3,877,23942.1,0.18,4309.58,28251.68,Overdue
+INV0849,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2023-11-28,47.4,804,38109.6,0.18,6859.73,44969.33,Paid
+INV0850,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ065,School Renovation 65,2023-12-01,34.7,866,30050.2,0.18,5409.04,35459.24,Paid
+INV0851,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ045,Residential Complex Phase 45,2023-12-04,47.0,950,44650.0,0.18,8037.0,52687.0,Paid
+INV0852,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ036,Hospital Wing Extension 36,2023-12-08,21.4,929,19880.6,0.18,3578.51,23459.11,Paid
+INV0853,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ016,Residential Complex Phase 16,2023-12-10,23.6,941,22207.6,0.18,3997.37,26204.97,Paid
+INV0854,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2023-12-11,33.9,776,26306.4,0.18,4735.15,31041.55,Pending
+INV0855,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ047,Office Park Fitout 47,2023-12-14,22.0,1020,22440.0,0.18,4039.2,26479.2,Paid
+INV0856,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2023-12-16,32.8,772,25321.6,0.18,4557.89,29879.49,Paid
+INV0857,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-12-17,30.0,1028,30840.0,0.18,5551.2,36391.2,Paid
+INV0858,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ016,Residential Complex Phase 16,2023-12-17,47.1,910,42861.0,0.18,7714.98,50575.98,Paid
+INV0859,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2023-12-18,28.1,779,21889.9,0.18,3940.18,25830.08,Paid
+INV0860,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2023-12-19,25.4,934,23723.6,0.18,4270.25,27993.85,Paid
+INV0861,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2023-12-20,34.1,806,27484.6,0.18,4947.23,32431.83,Paid
+INV0862,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ036,Hospital Wing Extension 36,2023-12-22,39.2,902,35358.4,0.18,6364.51,41722.91,Paid
+INV0863,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ065,School Renovation 65,2023-12-22,45.9,852,39106.8,0.18,7039.22,46146.02,Paid
+INV0864,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2023-12-23,35.0,776,27160.0,0.18,4888.8,32048.8,Overdue
+INV0865,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ016,Residential Complex Phase 16,2023-12-24,43.3,932,40355.6,0.18,7264.01,47619.61,Paid
+INV0866,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ027,Commercial Tower Block 27,2023-12-30,39.3,1009,39653.7,0.18,7137.67,46791.37,Paid
+INV0867,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2023-12-30,39.4,769,30298.6,0.18,5453.75,35752.35,Paid
+INV0868,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2023-12-31,30.7,907,27844.9,0.18,5012.08,32856.98,Paid
+INV0869,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ016,Residential Complex Phase 16,2023-12-31,29.0,857,24853.0,0.18,4473.54,29326.54,Paid
+INV0870,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-01-01,23.3,783,18243.9,0.18,3283.9,21527.8,Paid
+INV0871,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2024-01-02,35.8,857,30680.6,0.18,5522.51,36203.11,Paid
+INV0872,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2024-01-03,38.8,870,33756.0,0.18,6076.08,39832.08,Paid
+INV0873,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ047,Office Park Fitout 47,2024-01-04,26.9,908,24425.2,0.18,4396.54,28821.74,Paid
+INV0874,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ065,School Renovation 65,2024-01-05,41.4,817,33823.8,0.18,6088.28,39912.08,Paid
+INV0875,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2024-01-07,23.8,1000,23800.0,0.18,4284.0,28084.0,Paid
+INV0876,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-01-08,31.6,815,25754.0,0.18,4635.72,30389.72,Paid
+INV0877,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ068,Hospital Wing Extension 68,2024-01-10,27.5,803,22082.5,0.18,3974.85,26057.35,Paid
+INV0878,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ036,Hospital Wing Extension 36,2024-01-12,27.9,927,25863.3,0.18,4655.39,30518.69,Paid
+INV0879,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2024-01-13,36.1,842,30396.2,0.18,5471.32,35867.52,Paid
+INV0880,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ016,Residential Complex Phase 16,2024-01-14,35.4,832,29452.8,0.18,5301.5,34754.3,Paid
+INV0881,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-01-15,25.9,781,20227.9,0.18,3641.02,23868.92,Paid
+INV0882,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2024-01-16,35.5,814,28897.0,0.18,5201.46,34098.46,Paid
+INV0883,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ068,Hospital Wing Extension 68,2024-01-17,36.8,833,30654.4,0.18,5517.79,36172.19,Paid
+INV0884,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ036,Hospital Wing Extension 36,2024-01-19,41.8,1033,43179.4,0.18,7772.29,50951.69,Overdue
+INV0885,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2024-01-20,35.7,738,26346.6,0.18,4742.39,31088.99,Paid
+INV0886,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ016,Residential Complex Phase 16,2024-01-21,22.6,843,19051.8,0.18,3429.32,22481.12,Paid
+INV0887,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ004,School Renovation 4,2024-01-22,29.2,880,25696.0,0.18,4625.28,30321.28,Paid
+INV0888,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ068,Hospital Wing Extension 68,2024-01-24,20.8,809,16827.2,0.18,3028.9,19856.1,Paid
+INV0889,FL002,Ravi Mehta,Electrician,Ridgeline Developers,PRJ047,Office Park Fitout 47,2024-01-25,40.9,1040,42536.0,0.18,7656.48,50192.48,Paid
+INV0890,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ065,School Renovation 65,2024-01-26,47.5,838,39805.0,0.18,7164.9,46969.9,Paid
+INV0891,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ027,Commercial Tower Block 27,2024-01-27,47.6,924,43982.4,0.18,7916.83,51899.23,Paid
+INV0892,FL001,Arjun Sharma,Plumber,Shivalik Construction Group,PRJ016,Residential Complex Phase 16,2024-01-28,24.8,886,21972.8,0.18,3955.1,25927.9,Pending
+INV0893,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-01-29,20.2,815,16463.0,0.18,2963.34,19426.34,Paid
+INV0894,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2024-01-30,47.4,824,39057.6,0.18,7030.37,46087.97,Pending
+INV0895,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ067,Commercial Tower Block 67,2024-01-31,42.7,841,35910.7,0.18,6463.93,42374.63,Pending
+INV0896,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ068,Hospital Wing Extension 68,2024-01-31,32.2,739,23795.8,0.18,4283.24,28079.04,Paid
+INV0897,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ065,School Renovation 65,2024-02-02,22.2,853,18936.6,0.18,3408.59,22345.19,Paid
+INV0898,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ027,Commercial Tower Block 27,2024-02-03,31.5,915,28822.5,0.18,5188.05,34010.55,Overdue
+INV0899,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2024-02-03,28.4,736,20902.4,0.18,3762.43,24664.83,Paid
+INV0900,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-02-05,37.2,737,27416.4,0.18,4934.95,32351.35,Pending
+INV0901,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ004,School Renovation 4,2024-02-05,31.3,875,27387.5,0.18,4929.75,32317.25,Paid
+INV0902,FL001,Arjun Sharma,Plumber,Ridgeline Developers,PRJ023,Office Park Fitout 23,2024-02-06,26.4,945,24948.0,0.18,4490.64,29438.64,Paid
+INV0903,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2024-02-10,24.1,847,20412.7,0.18,3674.29,24086.99,Pending
+INV0904,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ027,Commercial Tower Block 27,2024-02-10,23.6,933,22018.8,0.18,3963.38,25982.18,Paid
+INV0905,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ030,Hospital Wing Extension 30,2024-02-15,27.3,944,25771.2,0.18,4638.82,30410.02,Paid
+INV0906,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ036,Hospital Wing Extension 36,2024-02-16,45.4,1046,47488.4,0.18,8547.91,56036.31,Paid
+INV0907,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2024-02-17,47.2,869,41016.8,0.18,7383.02,48399.82,Overdue
+INV0908,FL002,Ravi Mehta,Electrician,Shivalik Construction Group,PRJ040,School Renovation 40,2024-02-18,45.3,988,44756.4,0.18,8056.15,52812.55,Paid
+INV0909,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-02-19,38.1,853,32499.3,0.18,5849.87,38349.17,Paid
+INV0910,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ030,Hospital Wing Extension 30,2024-02-22,32.7,1040,34008.0,0.18,6121.44,40129.44,Paid
+INV0911,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ065,School Renovation 65,2024-02-23,34.4,745,25628.0,0.18,4613.04,30241.04,Paid
+INV0912,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ039,Office Park Fitout 39,2024-02-24,25.3,986,24945.8,0.18,4490.24,29436.04,Paid
+INV0913,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2024-02-24,39.8,851,33869.8,0.18,6096.56,39966.36,Pending
+INV0914,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ004,School Renovation 4,2024-02-26,28.5,853,24310.5,0.18,4375.89,28686.39,Paid
+INV0915,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ036,Hospital Wing Extension 36,2024-03-01,45.3,959,43442.7,0.18,7819.69,51262.39,Paid
+INV0916,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ065,School Renovation 65,2024-03-01,21.2,807,17108.4,0.18,3079.51,20187.91,Paid
+INV0917,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2024-03-02,41.1,876,36003.6,0.18,6480.65,42484.25,Paid
+INV0918,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ039,Office Park Fitout 39,2024-03-02,45.9,1050,48195.0,0.18,8675.1,56870.1,Paid
+INV0919,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ004,School Renovation 4,2024-03-04,38.3,919,35197.7,0.18,6335.59,41533.29,Paid
+INV0920,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-03-04,46.0,744,34224.0,0.18,6160.32,40384.32,Pending
+INV0921,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ068,Hospital Wing Extension 68,2024-03-06,31.4,823,25842.2,0.18,4651.6,30493.8,Paid
+INV0922,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ036,Hospital Wing Extension 36,2024-03-08,27.4,912,24988.8,0.18,4497.98,29486.78,Paid
+INV0923,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-03-11,40.3,810,32643.0,0.18,5875.74,38518.74,Paid
+INV0924,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ030,Hospital Wing Extension 30,2024-03-14,26.2,950,24890.0,0.18,4480.2,29370.2,Pending
+INV0925,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ036,Hospital Wing Extension 36,2024-03-15,21.1,974,20551.4,0.18,3699.25,24250.65,Paid
+INV0926,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ065,School Renovation 65,2024-03-15,38.8,737,28595.6,0.18,5147.21,33742.81,Paid
+INV0927,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ039,Office Park Fitout 39,2024-03-16,34.0,1035,35190.0,0.18,6334.2,41524.2,Paid
+INV0928,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ027,Commercial Tower Block 27,2024-03-16,46.2,994,45922.8,0.18,8266.1,54188.9,Paid
+INV0929,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ004,School Renovation 4,2024-03-18,38.6,885,34161.0,0.18,6148.98,40309.98,Paid
+INV0930,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ036,Hospital Wing Extension 36,2024-03-22,31.9,929,29635.1,0.18,5334.32,34969.42,Paid
+INV0931,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ004,School Renovation 4,2024-03-25,26.6,879,23381.4,0.18,4208.65,27590.05,Paid
+INV0932,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-03-25,29.3,820,24026.0,0.18,4324.68,28350.68,Paid
+INV0933,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ068,Hospital Wing Extension 68,2024-03-27,46.6,864,40262.4,0.18,7247.23,47509.63,Paid
+INV0934,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ030,Hospital Wing Extension 30,2024-03-28,42.8,905,38734.0,0.18,6972.12,45706.12,Overdue
+INV0935,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ039,Office Park Fitout 39,2024-03-30,45.8,945,43281.0,0.18,7790.58,51071.58,Paid
+INV0936,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ027,Commercial Tower Block 27,2024-03-30,38.6,991,38252.6,0.18,6885.47,45138.07,Pending
+INV0937,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-04-01,43.5,816,35496.0,0.18,6389.28,41885.28,Overdue
+INV0938,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ030,Hospital Wing Extension 30,2024-04-04,38.1,932,35509.2,0.18,6391.66,41900.86,Paid
+INV0939,FL001,Arjun Sharma,Plumber,Himalaya Constructions,PRJ004,School Renovation 4,2024-04-08,41.5,916,38014.0,0.18,6842.52,44856.52,Paid
+INV0940,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-04-08,43.6,876,38193.6,0.18,6874.85,45068.45,Paid
+INV0941,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ039,Office Park Fitout 39,2024-04-13,44.7,1029,45996.3,0.18,8279.33,54275.63,Pending
+INV0942,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-04-15,23.3,808,18826.4,0.18,3388.75,22215.15,Paid
+INV0943,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ008,Commercial Tower Block 8,2024-04-15,45.4,876,39770.4,0.18,7158.67,46929.07,Pending
+INV0944,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ068,Hospital Wing Extension 68,2024-04-17,46.2,785,36267.0,0.18,6528.06,42795.06,Paid
+INV0945,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ030,Hospital Wing Extension 30,2024-04-18,24.7,1046,25836.2,0.18,4650.52,30486.72,Paid
+INV0946,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ027,Commercial Tower Block 27,2024-04-20,35.9,1024,36761.6,0.18,6617.09,43378.69,Paid
+INV0947,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-04-22,20.9,835,17451.5,0.18,3141.27,20592.77,Paid
+INV0948,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ008,Commercial Tower Block 8,2024-04-22,28.6,815,23309.0,0.18,4195.62,27504.62,Paid
+INV0949,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ068,Hospital Wing Extension 68,2024-04-24,47.2,842,39742.4,0.18,7153.63,46896.03,Paid
+INV0950,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ030,Hospital Wing Extension 30,2024-04-25,33.9,997,33798.3,0.18,6083.69,39881.99,Paid
+INV0951,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2024-04-27,25.5,751,19150.5,0.18,3447.09,22597.59,Paid
+INV0952,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ039,Office Park Fitout 39,2024-04-27,47.2,1015,47908.0,0.18,8623.44,56531.44,Pending
+INV0953,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ027,Commercial Tower Block 27,2024-04-27,41.3,911,37624.3,0.18,6772.37,44396.67,Paid
+INV0954,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ008,Commercial Tower Block 8,2024-04-29,46.5,853,39664.5,0.18,7139.61,46804.11,Paid
+INV0955,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ030,Hospital Wing Extension 30,2024-05-02,26.0,947,24622.0,0.18,4431.96,29053.96,Paid
+INV0956,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ065,School Renovation 65,2024-05-03,39.5,777,30691.5,0.18,5524.47,36215.97,Paid
+INV0957,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ027,Commercial Tower Block 27,2024-05-04,32.9,931,30629.9,0.18,5513.38,36143.28,Pending
+INV0958,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ039,Office Park Fitout 39,2024-05-04,36.9,1031,38043.9,0.18,6847.9,44891.8,Paid
+INV0959,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2024-05-04,38.8,752,29177.6,0.18,5251.97,34429.57,Overdue
+INV0960,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-05-06,23.1,739,17070.9,0.18,3072.76,20143.66,Paid
+INV0961,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ068,Hospital Wing Extension 68,2024-05-08,28.9,838,24218.2,0.18,4359.28,28577.48,Paid
+INV0962,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ030,Hospital Wing Extension 30,2024-05-09,24.2,962,23280.4,0.18,4190.47,27470.87,Paid
+INV0963,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ065,School Renovation 65,2024-05-10,25.1,820,20582.0,0.18,3704.76,24286.76,Overdue
+INV0964,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2024-05-11,33.7,860,28982.0,0.18,5216.76,34198.76,Pending
+INV0965,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ027,Commercial Tower Block 27,2024-05-11,32.8,1009,33095.2,0.18,5957.14,39052.34,Paid
+INV0966,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-05-13,32.4,736,23846.4,0.18,4292.35,28138.75,Paid
+INV0967,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ039,Office Park Fitout 39,2024-05-18,37.5,974,36525.0,0.18,6574.5,43099.5,Paid
+INV0968,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ068,Hospital Wing Extension 68,2024-05-22,43.0,735,31605.0,0.18,5688.9,37293.9,Paid
+INV0969,FL003,Suresh Rawat,Carpenter,Uttarakhand Projects Corp,PRJ063,Residential Complex Phase 63,2024-05-25,30.8,733,22576.4,0.18,4063.75,26640.15,Paid
+INV0970,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-05-27,34.7,813,28211.1,0.18,5078.0,33289.1,Paid
+INV0971,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ068,Hospital Wing Extension 68,2024-05-29,21.0,743,15603.0,0.18,2808.54,18411.54,Paid
+INV0972,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ030,Hospital Wing Extension 30,2024-05-30,27.0,1039,28053.0,0.18,5049.54,33102.54,Paid
+INV0973,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ039,Office Park Fitout 39,2024-06-01,29.0,929,26941.0,0.18,4849.38,31790.38,Paid
+INV0974,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ027,Commercial Tower Block 27,2024-06-01,45.3,942,42672.6,0.18,7681.07,50353.67,Paid
+INV0975,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ008,Commercial Tower Block 8,2024-06-03,27.9,916,25556.4,0.18,4600.15,30156.55,Paid
+INV0976,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ039,Office Park Fitout 39,2024-06-08,36.3,1006,36517.8,0.18,6573.2,43091.0,Paid
+INV0977,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ027,Commercial Tower Block 27,2024-06-08,40.3,959,38647.7,0.18,6956.59,45604.29,Paid
+INV0978,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ008,Commercial Tower Block 8,2024-06-10,27.4,950,26030.0,0.18,4685.4,30715.4,Paid
+INV0979,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-06-10,40.3,847,34134.1,0.18,6144.14,40278.24,Paid
+INV0980,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ068,Hospital Wing Extension 68,2024-06-12,39.6,761,30135.6,0.18,5424.41,35560.01,Paid
+INV0981,FL002,Ravi Mehta,Electrician,Alpine Infrastructure Ltd,PRJ030,Hospital Wing Extension 30,2024-06-13,29.6,1044,30902.4,0.18,5562.43,36464.83,Paid
+INV0982,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ008,Commercial Tower Block 8,2024-06-17,31.9,939,29954.1,0.18,5391.74,35345.84,Paid
+INV0983,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ068,Hospital Wing Extension 68,2024-06-19,32.4,732,23716.8,0.18,4269.02,27985.82,Pending
+INV0984,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ039,Office Park Fitout 39,2024-06-22,20.7,937,19395.9,0.18,3491.26,22887.16,Paid
+INV0985,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ068,Hospital Wing Extension 68,2024-06-26,47.4,795,37683.0,0.18,6782.94,44465.94,Paid
+INV0986,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ027,Commercial Tower Block 27,2024-06-29,22.2,957,21245.4,0.18,3824.17,25069.57,Paid
+INV0987,FL001,Arjun Sharma,Plumber,Dehradun Builders & Co,PRJ008,Commercial Tower Block 8,2024-07-01,28.6,945,27027.0,0.18,4864.86,31891.86,Pending
+INV0988,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ027,Commercial Tower Block 27,2024-07-06,20.2,987,19937.4,0.18,3588.73,23526.13,Pending
+INV0989,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ068,Hospital Wing Extension 68,2024-07-10,45.6,811,36981.6,0.18,6656.69,43638.29,Pending
+INV0990,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ039,Office Park Fitout 39,2024-07-13,21.7,975,21157.5,0.18,3808.35,24965.85,Paid
+INV0991,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-07-15,27.7,811,22464.7,0.18,4043.65,26508.35,Paid
+INV0992,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ027,Commercial Tower Block 27,2024-07-20,22.5,926,20835.0,0.18,3750.3,24585.3,Paid
+INV0993,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-07-22,27.6,770,21252.0,0.18,3825.36,25077.36,Paid
+INV0994,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ039,Office Park Fitout 39,2024-07-27,40.7,957,38949.9,0.18,7010.98,45960.88,Paid
+INV0995,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ027,Commercial Tower Block 27,2024-07-27,28.4,997,28314.8,0.18,5096.66,33411.46,Paid
+INV0996,FL002,Ravi Mehta,Electrician,Uttarakhand Projects Corp,PRJ039,Office Park Fitout 39,2024-08-03,26.7,973,25979.1,0.18,4676.24,30655.34,Paid
+INV0997,FL002,Ravi Mehta,Electrician,Dehradun Builders & Co,PRJ027,Commercial Tower Block 27,2024-08-03,23.7,936,22183.2,0.18,3992.98,26176.18,Paid
+INV0998,FL003,Suresh Rawat,Carpenter,Dehradun Builders & Co,PRJ054,Residential Complex Phase 54,2024-08-05,34.4,782,26900.8,0.18,4842.14,31742.94,Paid
+INV0999,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ068,Hospital Wing Extension 68,2024-08-07,31.8,755,24009.0,0.18,4321.62,28330.62,Pending
+INV1000,FL003,Suresh Rawat,Carpenter,Shivalik Construction Group,PRJ068,Hospital Wing Extension 68,2024-08-21,35.3,813,28698.9,0.18,5165.8,33864.7,Paid
