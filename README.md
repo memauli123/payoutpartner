@@ -9,19 +9,19 @@ I generated 1000 realistic invoice records for three freelancers:
 Each freelancer works on projects for construction companies and invoices weekly.
 
 ### Fields I Used
-- Invoice ID
-- Invoice Date
-- Freelancer ID
-- Freelancer Name
-- Trade
-- Company Name
-- Project ID
-- Project Name
+- Invoice ID-Unique invoice identifier
+- Invoice Date-Enables reporting
+- Freelancer ID-Unique freelancer identifier
+- Freelancer Name-Identifying the freelancer
+- Trade-Freelancer's profession sepecification
+- Company Name-customer identification
+- Project ID-unique identifier for project
+- Project Name-project description
 - Hours Worked
-- Hourly Rate
-- Subtotal
-- GST Amount
-- Total Amount
+- Hourly Rate-Rate charged per hour
+- Subtotal-Income before GST
+- GST Amount-Tax collected on invoice
+- Total Amount-Final invoice value
 
 ---
 
